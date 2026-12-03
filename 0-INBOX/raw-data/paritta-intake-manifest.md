@@ -2,7 +2,7 @@
 
 Scratch file for human review. Nothing here is authoritative and nothing here may be cited from `2-RAILS/` or `3-TRANSFORMATIONS/`.
 
-This folder holds the raw material for the 19 chants listed in the vault README, gathered on 2026-12-03. **Nothing has been placed in `1-SOURCES/` yet.** Promotion happens one file at a time with the `raw-to-sources` skill (`--type root`), after a human has reviewed the raw file.
+This folder holds the raw material for the 19 chants listed in the vault README, gathered on 2026-12-03. **Update, 2026-12-03:** the project owner approved promotion, and all 18 files were placed in `1-SOURCES/Text/` (see section 5).
 
 Rule used to choose the source: **where the CST edition has the text, the CST text is used.** Texts that CST does not contain are copied from the `WeBuddhist-Data/pali-chanting-text` vault.
 
@@ -65,3 +65,30 @@ Copied unchanged from `1-SOURCES/Text/` of `WeBuddhist-Data/pali-chanting-text` 
 ## 4. Next step
 
 For each reviewed raw file: run `raw-to-sources` with `--type root`, then the formatting skills (`format-root-text`, `add-block-ids`). The vault annex (`4-SYSTEM/Guidelines/vault-annex.md`) should first declare this vault as a **collection vault** (see `4-SYSTEM/Guidelines/vault-variants.md` §1) and fix the block-ID scheme; that is a human task.
+
+## 5. Promoted to `1-SOURCES/Text/` (2026-12-03)
+
+| Chant | Source file | From |
+|---|---|---|
+| Mahāmaṅgala Sutta | `1-SOURCES/Text/mahamangala-sutta-cst-pi.md` | CST |
+| Ratana Sutta | `1-SOURCES/Text/ratana-sutta-cst-pi.md` | CST |
+| Tirokuṭṭa Sutta | `1-SOURCES/Text/tirokutta-sutta-cst-pi.md` | CST |
+| Karaṇīya Mettā Sutta | `1-SOURCES/Text/karaniya-metta-sutta-cst-pi.md` | CST |
+| Khandha Paritta | `1-SOURCES/Text/khandha-paritta-cst-pi.md` | CST |
+| Mora Paritta | `1-SOURCES/Text/mora-paritta-cst-pi.md` | CST |
+| Vaṭṭa Paritta | `1-SOURCES/Text/vatta-paritta-cst-pi.md` | CST |
+| Dhajagga Paritta | `1-SOURCES/Text/dhajagga-paritta-cst-pi.md` | CST |
+| Āṭānāṭiya Paritta | `1-SOURCES/Text/atanatiya-paritta-cst-pi.md` | CST |
+| Aṅgulimāla Paritta | `1-SOURCES/Text/angulimala-paritta-cst-pi.md` | CST |
+| Bojjhaṅga Paritta | `1-SOURCES/Text/bojjhanga-paritta-cst-pi.md` | CST |
+| Pubbaṇha Sutta | `1-SOURCES/Text/pubbanha-sutta-cst-pi.md` | CST |
+| Girimānanda Sutta | `1-SOURCES/Text/girimananda-sutta-cst-pi.md` | CST |
+| Bodhi Pūjā | `1-SOURCES/Text/bodhi-puja-pi.md` | pali-chanting-text |
+| Bojjhaṅga Sutta | `1-SOURCES/Text/bojjhanga-sutta-pi.md` | pali-chanting-text |
+| Jayamaṅgala Aṭṭhagāthā | `1-SOURCES/Text/jayamangala-atthagatha-pi.md` | pali-chanting-text |
+| Jinapañjara Paritta | `1-SOURCES/Text/jinapanjara-paritta-pi.md` | pali-chanting-text |
+| Tiratana Vandanā | `1-SOURCES/Text/tiratana-vandana-pi.md` | pali-chanting-text |
+
+- CST files: frontmatter added, `status: 0-raw`, body identical to the raw extract (not segmented, no block IDs). Cleaning logs are in `0-INBOX/temp/<file>/`.
+- pali-chanting-text files: copied byte for byte, including their frontmatter, block IDs and platform identifiers; only the filename changed to this vault's naming rule.
+- The decisions listed in sections 1 and 2 are still open.
