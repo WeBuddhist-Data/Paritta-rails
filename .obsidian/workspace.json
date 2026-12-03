@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 310.16668701171875
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -198,7 +198,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "d066ca5c15f520a5",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
     "README.md",
     "0-INBOX/List of chants for paritta..md",
