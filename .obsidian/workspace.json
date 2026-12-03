@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 310.16668701171875
+    "width": 200
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -198,10 +198,11 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "d066ca5c15f520a5",
   "lastOpenFiles": [
     "README.md",
     "0-INBOX/List of chants for paritta..md",
+    "0-INBOX/paritta-chant-list-comparison.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
     "gemini-scribe/Background-Tasks",
@@ -234,7 +235,6 @@
     "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
     "4-SYSTEM/Skills/format-commentary/SKILL.md",
     "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md"
+    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md"
   ]
 }
