@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/tirokutta-sutta-cst-pi.md",
+                "file": "1-SOURCES/Text/mora-paritta-cst-pi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "tirokutta-sutta-cst-pi"
+              "title": "mora-paritta-cst-pi"
             }
           }
         ]
@@ -198,8 +198,12 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "d066ca5c15f520a5",
   "lastOpenFiles": [
+    "1-SOURCES/Text/pubbanha-sutta-cst-pi.md",
+    "1-SOURCES/Text/ratana-sutta-cst-pi.md",
+    "1-SOURCES/Text/tiratana-vandana-pi.md",
+    "1-SOURCES/Text/tirokutta-sutta-cst-pi.md",
     "4-SYSTEM/Skills/library-upload/scripts/webuddhist/__pycache__/vault.cpython-315.pyc",
     "4-SYSTEM/Skills/library-upload/scripts/webuddhist/__pycache__/envs.cpython-315.pyc",
     "4-SYSTEM/Skills/library-upload/scripts/webuddhist/__pycache__/api.cpython-315.pyc",
@@ -210,11 +214,7 @@
     "4-SYSTEM/ledgers",
     "4-SYSTEM/scripts/parser-root-text/output/vatta-paritta-cst-pi/vatta-paritta-cst-pi.toc.json",
     "4-SYSTEM/scripts/parser-root-text/output/vatta-paritta-cst-pi/vatta-paritta-cst-pi.text.json",
-    "4-SYSTEM/scripts/parser-root-text/output/vatta-paritta-cst-pi/vatta-paritta-cst-pi.edition.json",
     "1-SOURCES/Text/vatta-paritta-cst-pi.md",
-    "1-SOURCES/Text/tiratana-vandana-pi.md",
-    "1-SOURCES/Text/ratana-sutta-cst-pi.md",
-    "1-SOURCES/Text/pubbanha-sutta-cst-pi.md",
     "1-SOURCES/Text/mora-paritta-cst-pi.md",
     "1-SOURCES/Text/mahamangala-sutta-cst-pi.md",
     "1-SOURCES/Text/khandha-paritta-cst-pi.md",

@@ -1,7 +1,7 @@
 {
   "status": "error",
   "source": "1-SOURCES/Text/bodhi-puja-pi.md",
-  "validated_at": "2026-12-03T18:08:17.930483+00:00",
+  "validated_at": "2026-12-03T18:44:49.052719+00:00",
   "error_count": 1,
   "errors": [
     "alt_titles: Pali titles must be in Roman script (e.g. IAST), got 'बोधि पूजा'"

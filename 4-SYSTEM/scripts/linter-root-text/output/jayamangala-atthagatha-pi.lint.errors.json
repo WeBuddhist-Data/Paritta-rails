@@ -1,7 +1,7 @@
 {
   "status": "error",
   "source": "1-SOURCES/Text/jayamangala-atthagatha-pi.md",
-  "validated_at": "2026-12-03T18:08:18.879303+00:00",
+  "validated_at": "2026-12-03T18:44:52.127605+00:00",
   "error_count": 1,
   "errors": [
     "alt_titles: Pali titles must be in Roman script (e.g. IAST), got 'जयमंगल अट्ठगाथा'"
