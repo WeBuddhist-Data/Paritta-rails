@@ -11,60 +11,90 @@
           {
             "start": 0,
             "end": 46
-          },
+          }
+        ],
+        "type": "verse",
+        "reference": "0-1"
+      },
+      {
+        "lines": [
           {
             "start": 46,
             "end": 87
           }
         ],
         "type": "verse",
-        "reference": "79"
+        "reference": "0-2"
       },
       {
         "lines": [
           {
             "start": 87,
             "end": 134
-          },
+          }
+        ],
+        "type": "verse",
+        "reference": "0-3"
+      },
+      {
+        "lines": [
           {
             "start": 134,
             "end": 175
           }
         ],
         "type": "verse",
-        "reference": "80"
+        "reference": "0-4"
       },
       {
         "lines": [
           {
             "start": 175,
             "end": 220
-          },
+          }
+        ],
+        "type": "verse",
+        "reference": "0-5"
+      },
+      {
+        "lines": [
           {
             "start": 220,
             "end": 263
           }
         ],
         "type": "verse",
-        "reference": "81"
+        "reference": "0-6"
       },
       {
         "lines": [
           {
             "start": 263,
             "end": 308
-          },
+          }
+        ],
+        "type": "verse",
+        "reference": "0-7"
+      },
+      {
+        "lines": [
           {
             "start": 308,
             "end": 357
-          },
+          }
+        ],
+        "type": "verse",
+        "reference": "0-8"
+      },
+      {
+        "lines": [
           {
             "start": 357,
             "end": 404
           }
         ],
         "type": "verse",
-        "reference": "82"
+        "reference": "0-9"
       }
     ]
   }

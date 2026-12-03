@@ -3,184 +3,358 @@
     "type": "critical",
     "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0301m.mul.xml"
   },
-  "content": "Sāvatthiyaṃ. Tatra kho bhagavā bhikkhū āmantesi – ‘‘bhikkhavo’’ti. ‘‘Bhadante’’ti te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca –‘‘Bhūtapubbaṃ, bhikkhave, devāsurasaṅgāmo samupabyūḷho ahosi. Atha kho, bhikkhave, sakko devānamindo deve tāvatiṃse āmantesi –‘Sace, mārisā, devānaṃ saṅgāmagatānaṃ uppajjeyya bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, mameva tasmiṃ samaye dhajaggaṃ ullokeyyātha. Mamañhi vo dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati’.‘No ce me dhajaggaṃ ullokeyyātha, atha pajāpatissa devarājassa dhajaggaṃ ullokeyyātha. Pajāpatissa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati’.‘No ce pajāpatissa devarājassa dhajaggaṃ ullokeyyātha, atha varuṇassa devarājassa dhajaggaṃ ullokeyyātha. Varuṇassa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati’.‘No ce varuṇassa devarājassa dhajaggaṃ ullokeyyātha, atha īsānassa devarājassa dhajaggaṃ ullokeyyātha. Īsānassa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissatī’’’ti.‘‘Taṃ kho pana, bhikkhave, sakkassa vā devānamindassa dhajaggaṃ ullokayataṃ, pajāpatissa vā devarājassa dhajaggaṃ ullokayataṃ, varuṇassa vā devarājassa dhajaggaṃ ullokayataṃ, īsānassa vā devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyethāpi nopi pahīyetha.‘‘Taṃ kissa hetu? Sakko hi, bhikkhave, devānamindo avītarāgo avītadoso avītamoho bhīru chambhī utrāsī palāyīti.‘‘Ahañca kho, bhikkhave, evaṃ vadāmi – ‘sace tumhākaṃ, bhikkhave, araññagatānaṃ vā rukkhamūlagatānaṃ vā suññāgāragatānaṃ vā uppajjeyya bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, mameva tasmiṃ samaye anussareyyātha – itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti. Mamañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.‘‘No ce maṃ anussareyyātha, atha dhammaṃ anussareyyātha – ‘svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhī’ti. Dhammañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.‘‘No ce dhammaṃ anussareyyātha, atha saṅghaṃ anussareyyātha – ‘suppaṭipanno bhagavato sāvakasaṅgho ujuppaṭipanno bhagavato sāvakasaṅgho ñāyappaṭipanno bhagavato sāvakasaṅgho sāmīcippaṭipanno bhagavato sāvakasaṅgho, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvakasaṅgho, āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassā’ti. Saṅghañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.‘‘Taṃ kissa hetu? Tathāgato hi, bhikkhave, arahaṃ sammāsambuddho vītarāgo vītadoso vītamoho abhīru acchambhī anutrāsī apalāyī’’ti. Idamavoca bhagavā. Idaṃ vatvāna sugato athāparaṃ etadavoca satthā –‘‘Araññe rukkhamūle vā, suññāgāreva bhikkhavo;Anussaretha sambuddhaṃ, bhayaṃ tumhāka no siyā.‘‘No ce buddhaṃ sareyyātha, lokajeṭṭhaṃ narāsabhaṃ;Atha dhammaṃ sareyyātha, niyyānikaṃ sudesitaṃ.‘‘No ce dhammaṃ sareyyātha, niyyānikaṃ sudesitaṃ;Atha saṅghaṃ sareyyātha, puññakkhettaṃ anuttaraṃ.‘‘Evaṃ buddhaṃ sarantānaṃ, dhammaṃ saṅghañca bhikkhavo;Bhayaṃ vā chambhitattaṃ vā, lomahaṃso na hessatī’’ti.",
+  "content": "Sāvatthiyaṃ.Tatra kho bhagavā bhikkhū āmantesi – ‘‘bhikkhavo’’ti.‘‘Bhadante’’ti te bhikkhū bhagavato paccassosuṃ.Bhagavā etadavoca –‘‘Bhūtapubbaṃ, bhikkhave, devāsurasaṅgāmo samupabyūḷho ahosi.Atha kho, bhikkhave, sakko devānamindo deve tāvatiṃse āmantesi –‘Sace, mārisā, devānaṃ saṅgāmagatānaṃ uppajjeyya bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, mameva tasmiṃ samaye dhajaggaṃ ullokeyyātha.Mamañhi vo dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati’.‘No ce me dhajaggaṃ ullokeyyātha, atha pajāpatissa devarājassa dhajaggaṃ ullokeyyātha.Pajāpatissa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati’.‘No ce pajāpatissa devarājassa dhajaggaṃ ullokeyyātha, atha varuṇassa devarājassa dhajaggaṃ ullokeyyātha.Varuṇassa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati’.‘No ce varuṇassa devarājassa dhajaggaṃ ullokeyyātha, atha īsānassa devarājassa dhajaggaṃ ullokeyyātha.Īsānassa hi vo devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissatī’’’ti.‘‘Taṃ kho pana, bhikkhave, sakkassa vā devānamindassa dhajaggaṃ ullokayataṃ, pajāpatissa vā devarājassa dhajaggaṃ ullokayataṃ, varuṇassa vā devarājassa dhajaggaṃ ullokayataṃ, īsānassa vā devarājassa dhajaggaṃ ullokayataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyethāpi nopi pahīyetha.‘‘Taṃ kissa hetu?Sakko hi, bhikkhave, devānamindo avītarāgo avītadoso avītamoho bhīru chambhī utrāsī palāyīti.‘‘Ahañca kho, bhikkhave, evaṃ vadāmi – ‘sace tumhākaṃ, bhikkhave, araññagatānaṃ vā rukkhamūlagatānaṃ vā suññāgāragatānaṃ vā uppajjeyya bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, mameva tasmiṃ samaye anussareyyātha – itipi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā’ti.Mamañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.‘‘No ce maṃ anussareyyātha, atha dhammaṃ anussareyyātha – ‘svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhī’ti.Dhammañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.‘‘No ce dhammaṃ anussareyyātha, atha saṅghaṃ anussareyyātha – ‘suppaṭipanno bhagavato sāvakasaṅgho ujuppaṭipanno bhagavato sāvakasaṅgho ñāyappaṭipanno bhagavato sāvakasaṅgho sāmīcippaṭipanno bhagavato sāvakasaṅgho, yadidaṃ cattāri purisayugāni aṭṭha purisapuggalā esa bhagavato sāvakasaṅgho, āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassā’ti.Saṅghañhi vo, bhikkhave, anussarataṃ yaṃ bhavissati bhayaṃ vā chambhitattaṃ vā lomahaṃso vā, so pahīyissati.‘‘Taṃ kissa hetu?Tathāgato hi, bhikkhave, arahaṃ sammāsambuddho vītarāgo vītadoso vītamoho abhīru acchambhī anutrāsī apalāyī’’ti.Idamavoca bhagavā.Idaṃ vatvāna sugato athāparaṃ etadavoca satthā –‘‘Araññe rukkhamūle vā, suññāgāreva bhikkhavo;Anussaretha sambuddhaṃ, bhayaṃ tumhāka no siyā.‘‘No ce buddhaṃ sareyyātha, lokajeṭṭhaṃ narāsabhaṃ;Atha dhammaṃ sareyyātha, niyyānikaṃ sudesitaṃ.‘‘No ce dhammaṃ sareyyātha, niyyānikaṃ sudesitaṃ;Atha saṅghaṃ sareyyātha, puññakkhettaṃ anuttaraṃ.‘‘Evaṃ buddhaṃ sarantānaṃ, dhammaṃ saṅghañca bhikkhavo;Bhayaṃ vā chambhitattaṃ vā, lomahaṃso na hessatī’’ti.",
   "segmentation": {
     "segments": [
       {
         "lines": [
           {
             "start": 0,
-            "end": 135
+            "end": 12
           }
         ],
         "type": "verse",
-        "reference": "249-1"
+        "reference": "0-1"
       },
       {
         "lines": [
           {
-            "start": 135,
-            "end": 261
+            "start": 12,
+            "end": 65
           }
         ],
         "type": "verse",
-        "reference": "249-2"
+        "reference": "0-2"
       },
       {
         "lines": [
           {
-            "start": 261,
-            "end": 501
+            "start": 65,
+            "end": 113
           }
         ],
         "type": "verse",
-        "reference": "249-3"
+        "reference": "0-3"
       },
       {
         "lines": [
           {
-            "start": 501,
-            "end": 712
+            "start": 113,
+            "end": 132
           }
         ],
         "type": "verse",
-        "reference": "249-4"
+        "reference": "0-4"
       },
       {
         "lines": [
           {
-            "start": 712,
-            "end": 940
+            "start": 132,
+            "end": 193
           }
         ],
         "type": "verse",
-        "reference": "249-5"
+        "reference": "0-5"
       },
       {
         "lines": [
           {
-            "start": 940,
-            "end": 1168
+            "start": 193,
+            "end": 257
           }
         ],
         "type": "verse",
-        "reference": "249-6"
+        "reference": "0-6"
       },
       {
         "lines": [
           {
-            "start": 1168,
-            "end": 1475
+            "start": 257,
+            "end": 391
           }
         ],
         "type": "verse",
-        "reference": "249-7"
+        "reference": "0-7"
       },
       {
         "lines": [
           {
-            "start": 1475,
-            "end": 1586
+            "start": 391,
+            "end": 496
           }
         ],
         "type": "verse",
-        "reference": "249-8"
+        "reference": "0-8"
       },
       {
         "lines": [
           {
-            "start": 1586,
-            "end": 2050
+            "start": 496,
+            "end": 582
           }
         ],
         "type": "verse",
-        "reference": "249-9"
+        "reference": "0-9"
       },
       {
         "lines": [
           {
-            "start": 2050,
-            "end": 2318
+            "start": 582,
+            "end": 706
           }
         ],
         "type": "verse",
-        "reference": "249-10"
+        "reference": "0-10"
       },
       {
         "lines": [
           {
-            "start": 2318,
-            "end": 2800
+            "start": 706,
+            "end": 811
           }
         ],
         "type": "verse",
-        "reference": "249-11"
+        "reference": "0-11"
       },
       {
         "lines": [
           {
-            "start": 2800,
-            "end": 2998
+            "start": 811,
+            "end": 933
           }
         ],
         "type": "verse",
-        "reference": "249-12"
+        "reference": "0-12"
       },
       {
         "lines": [
           {
-            "start": 2998,
-            "end": 3044
-          },
-          {
-            "start": 3044,
-            "end": 3091
+            "start": 933,
+            "end": 1035
           }
         ],
         "type": "verse",
-        "reference": "249-13"
+        "reference": "0-13"
       },
       {
         "lines": [
           {
-            "start": 3091,
-            "end": 3142
-          },
-          {
-            "start": 3142,
-            "end": 3188
+            "start": 1035,
+            "end": 1160
           }
         ],
         "type": "verse",
-        "reference": "249-14"
+        "reference": "0-14"
       },
       {
         "lines": [
           {
-            "start": 3188,
-            "end": 3237
-          },
-          {
-            "start": 3237,
-            "end": 3286
+            "start": 1160,
+            "end": 1467
           }
         ],
         "type": "verse",
-        "reference": "249-15"
+        "reference": "0-15"
       },
       {
         "lines": [
           {
-            "start": 3286,
-            "end": 3341
-          },
-          {
-            "start": 3341,
-            "end": 3394
+            "start": 1467,
+            "end": 1484
           }
         ],
         "type": "verse",
-        "reference": "249-16"
+        "reference": "0-16"
+      },
+      {
+        "lines": [
+          {
+            "start": 1484,
+            "end": 1577
+          }
+        ],
+        "type": "verse",
+        "reference": "0-17"
+      },
+      {
+        "lines": [
+          {
+            "start": 1577,
+            "end": 1934
+          }
+        ],
+        "type": "verse",
+        "reference": "0-18"
+      },
+      {
+        "lines": [
+          {
+            "start": 1934,
+            "end": 2040
+          }
+        ],
+        "type": "verse",
+        "reference": "0-19"
+      },
+      {
+        "lines": [
+          {
+            "start": 2040,
+            "end": 2199
+          }
+        ],
+        "type": "verse",
+        "reference": "0-20"
+      },
+      {
+        "lines": [
+          {
+            "start": 2199,
+            "end": 2307
+          }
+        ],
+        "type": "verse",
+        "reference": "0-21"
+      },
+      {
+        "lines": [
+          {
+            "start": 2307,
+            "end": 2680
+          }
+        ],
+        "type": "verse",
+        "reference": "0-22"
+      },
+      {
+        "lines": [
+          {
+            "start": 2680,
+            "end": 2788
+          }
+        ],
+        "type": "verse",
+        "reference": "0-23"
+      },
+      {
+        "lines": [
+          {
+            "start": 2788,
+            "end": 2805
+          }
+        ],
+        "type": "verse",
+        "reference": "0-24"
+      },
+      {
+        "lines": [
+          {
+            "start": 2805,
+            "end": 2917
+          }
+        ],
+        "type": "verse",
+        "reference": "0-25"
+      },
+      {
+        "lines": [
+          {
+            "start": 2917,
+            "end": 2935
+          }
+        ],
+        "type": "verse",
+        "reference": "0-26"
+      },
+      {
+        "lines": [
+          {
+            "start": 2935,
+            "end": 2983
+          }
+        ],
+        "type": "verse",
+        "reference": "0-27"
+      },
+      {
+        "lines": [
+          {
+            "start": 2983,
+            "end": 3029
+          }
+        ],
+        "type": "verse",
+        "reference": "0-28"
+      },
+      {
+        "lines": [
+          {
+            "start": 3029,
+            "end": 3076
+          }
+        ],
+        "type": "verse",
+        "reference": "0-29"
+      },
+      {
+        "lines": [
+          {
+            "start": 3076,
+            "end": 3127
+          }
+        ],
+        "type": "verse",
+        "reference": "0-30"
+      },
+      {
+        "lines": [
+          {
+            "start": 3127,
+            "end": 3173
+          }
+        ],
+        "type": "verse",
+        "reference": "0-31"
+      },
+      {
+        "lines": [
+          {
+            "start": 3173,
+            "end": 3222
+          }
+        ],
+        "type": "verse",
+        "reference": "0-32"
+      },
+      {
+        "lines": [
+          {
+            "start": 3222,
+            "end": 3271
+          }
+        ],
+        "type": "verse",
+        "reference": "0-33"
+      },
+      {
+        "lines": [
+          {
+            "start": 3271,
+            "end": 3326
+          }
+        ],
+        "type": "verse",
+        "reference": "0-34"
+      },
+      {
+        "lines": [
+          {
+            "start": 3326,
+            "end": 3379
+          }
+        ],
+        "type": "verse",
+        "reference": "0-35"
       }
     ]
   }
