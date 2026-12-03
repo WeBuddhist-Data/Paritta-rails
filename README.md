@@ -59,6 +59,24 @@ material         descriptive     AI-generated output
 
 This vault serves **the Paritta chants** (Theravāda protective recitations), a collection of short texts. Vault-specific conventions (addressing scheme, registered commentary IDs, language tracks) live in [`4-SYSTEM/Guidelines/vault-annex.md`](4-SYSTEM/Guidelines/vault-annex.md).
 
+## The six request intentions
+
+People who post a paritta request on the ITCC live page pick one of six intentions. The same six are used to group the chants in the next section. They are listed in display order.
+
+| # | Intention | Covers | Colour | Hint shown in the text box |
+|---|---|---|---|---|
+| 1 | **Metta** | Good wishes for all beings. Also the default when nothing else fits. | Red | A good wish for all beings… |
+| 2 | **Health** | Illness, surgery, recovery | Green | For an illness, surgery or recovery… |
+| 3 | **Protection** | Travel, danger, fear | Blue | For travel, danger or fear… |
+| 4 | **Prosperity** | Work, business, studies, exams | Yellow | For work, business, studies or exams… |
+| 5 | **Blessings** | New home, wedding, birth, birthday | Orange | For a new home, wedding, birth or birthday… |
+| 6 | **Deceased** | For relatives who have passed away | White / grey | For a relative who has passed away… |
+
+- The order and the names are decided.
+- **Colours:** red for Metta is decided. The other five are a proposal.
+- **Hints:** the hint appears inside the text input box as its placeholder and changes with the selected intention. The English wording is a draft, and both names and hints still need translating for each interface language.
+- The page design is tracked in [WeBuddhist-PlanView #19](https://github.com/WeBuddhist/WeBuddhist-PlanView/issues/19).
+
 ## Paritta chants by intention
 
 Working list of the chants this vault is meant to hold, grouped by the six request intentions used on the ITCC live page: **Metta · Health · Protection · Prosperity · Blessings · Deceased**. Each chant has one main intention; "Also fits" is a secondary match.
