@@ -1,8 +1,8 @@
-# [text-slug]-rails
+# paritta-rails
 
 A collaborative [Obsidian](https://obsidian.md) vault that makes AI-powered work on a **classical text** reliable, traceable, and consistent at scale.
 
-> **Using this template:** Replace every `[text-slug]` placeholder with your text's slug (e.g. `bodhisattvacharyavatara`, `mulamadhyamakakarika`). Fill in the per-vault annex at `4-SYSTEM/Guidelines/vault-annex.md` with the conventions specific to your text. Then delete this note.
+> **Vault setup still open:** the per-vault annex at `4-SYSTEM/Guidelines/vault-annex.md` has not been filled in yet, and no source texts have been added. Both need a human contributor. Delete this note when done.
 
 ## Why
 
@@ -57,7 +57,51 @@ material         descriptive     AI-generated output
 - **[`3-TRANSFORMATIONS/`](3-TRANSFORMATIONS/)** — three categories of output (**Translations**, **Adaptations**, **Plans**). Each track is governed by `requirements.md` (style contract) + `termbase.md` (vocabulary contract); the AI-generated output files sit alongside, citing the rails.
 - **[`4-SYSTEM/`](4-SYSTEM/)** — skills and workflows for every stage of the pipeline, plus cross-cutting methodology docs and templates.
 
-This vault serves **[name of text]**. Vault-specific conventions (addressing scheme, registered commentary IDs, language tracks) live in [`4-SYSTEM/Guidelines/vault-annex.md`](4-SYSTEM/Guidelines/vault-annex.md).
+This vault serves **the Paritta chants** (Theravāda protective recitations), a collection of short texts. Vault-specific conventions (addressing scheme, registered commentary IDs, language tracks) live in [`4-SYSTEM/Guidelines/vault-annex.md`](4-SYSTEM/Guidelines/vault-annex.md).
+
+## Paritta chants by intention
+
+Working list of the chants this vault is meant to hold, grouped by the six request intentions used on the ITCC live page: **Metta · Health · Protection · Prosperity · Blessings · Deceased**. Each chant has one main intention; "Also fits" is a secondary match.
+
+| # | Chant | Intention | Also fits | Traditional use | Location in the CST edition |
+|---|---|---|---|---|---|
+| 1 | Karaṇīya Mettā Sutta | Metta | | Loving-kindness to all beings | Khuddakapāṭha 9, Mettasutta (`s0501m`); Suttanipāta, Uragavagga 8 (`s0505m`) |
+| 2 | Bojjhaṅga Paritta | Health | | Sickness and disease | Saṃyuttanikāya, Mahāvagga, Bojjhaṅgasaṃyutta, Gilānavagga 4, Paṭhamagilānasutta, and the suttas that follow (`s0305m`). The verse form "Bojjhaṅgo satisaṅkhāto" is not in CST |
+| 3 | Ratana Sutta | Health | Protection | Dangers from disease, spirits and famine | Khuddakapāṭha 6 (`s0501m`); Suttanipāta, Cūḷavagga 1 (`s0505m`) |
+| 4 | Jinapañjara | Health | Protection | Recited for the recovery of patients; protective "cage" | Not in CST (post-canonical) |
+| 5 | Girimānanda Sutta | Health | | Chanted for the sick (Sri Lanka) | Aṅguttaranikāya, Dasakanipāta, Sacittavagga 10 (`s0404m3`) |
+| 6 | Bodhi Pūjā | Health | Protection | Avoiding misfortune and disease | Not in CST (devotional verses) |
+| 7 | Khandha Paritta | Protection | | Snakes and other creatures | Aṅguttaranikāya, Catukkanipāta, Pattakammavagga 7, Ahirājasutta (`s0402m3`); Jātaka 203, Khaṇḍajātaka (`s0513m`); Vinaya, Cūḷavagga, Khuddakavatthukkhandhaka (`vin02m3`) |
+| 8 | Mora Paritta | Protection | | Safety; snares and imprisonment. Morning and evening forms | Jātaka 159, Morajātaka (`s0513m`) |
+| 9 | Dhajagga Paritta | Protection | | Fear and dread | Saṃyuttanikāya, Sagāthāvagga, Sakkasaṃyutta 3, Dhajaggasutta (`s0301m`) |
+| 10 | Āṭānāṭiya Paritta | Protection | Health | Harmful spirits; health and happiness | Dīghanikāya, Pāthikavagga 9, Āṭānāṭiyasutta (`s0103m`) |
+| 11 | Vaṭṭa Paritta | Protection | | Fire | Verses found in the Cariyāpiṭaka (`s0512m`) and the Jātaka (`s0513m`); exact heading to confirm |
+| 12 | Pubbaṇha Sutta | Protection | Blessings | Bad omens; gaining happiness | Aṅguttaranikāya, Tikanipāta, Maṅgalavagga 10, Pubbaṇhasutta (`s0402m2`). The Burmese paritta adds further verses |
+| 13 | Abhaya Paritta | Protection | | Bad omens and misfortune | Not found in CST |
+| 14 | Mahāmaṅgala Sutta | Prosperity | Blessings | Blessings and prosperity | Khuddakapāṭha 5, Maṅgalasutta (`s0501m`); also in the Suttanipāta (`s0505m`), heading to confirm |
+| 15 | Jayamaṅgala Aṭṭhagāthā | Prosperity | Blessings | Victory and success; weddings | Not in CST (post-canonical) |
+| 16 | Aṅgulimāla Paritta | Blessings | | Expectant mothers, easy delivery | Majjhimanikāya, Majjhimapaṇṇāsa, Rājavagga 6, Aṅgulimālasutta (`s0202m`). The paritta is the truth-statement inside the sutta |
+| 17 | Triratna (homage to the Three Jewels) | Blessings | | General blessing that opens most chanting | No standalone text. The "Itipi so bhagavā" formula recurs across the canon, for example in the Dhajaggasutta (`s0301m`) |
+| 18 | Jaya Paritta | Blessings | Prosperity | Victory blessing at auspicious occasions | Not found as a text in CST |
+| 19 | Tirokuṭṭa Sutta | Deceased | | Sharing merit with departed relatives | Khuddakapāṭha (`s0501m`), heading to confirm |
+
+**CST** is the Chaṭṭha Saṅgāyana Tipiṭaka published by the Vipassana Research Institute (tipitaka.org). File codes are the Roman-script `.mul.xml` files in [VipassanaTech/tipitaka-xml](https://github.com/VipassanaTech/tipitaka-xml), folder `romn/`. Locations were found by searching that edition for each chant's opening words.
+
+**How the list was built**
+
+- All eleven texts of the Burmese Mahāparitta and all twelve of the Thai Sipsong Tamnan are included.
+- From the Sri Lankan Pirit Potha, only the texts shared with the other two collections, plus Girimānanda.
+- Five chants from the team's own reference list: Tirokuṭṭa, Jayamaṅgala Aṭṭhagāthā, Triratna, Bodhi Pūjā, Jinapañjara.
+
+**Status: draft, not yet reviewed**
+
+- The traditional uses of the Burmese eleven follow Sayadaw U Sīlānanda's introduction to the Paritta.
+- The intention assigned to Tirokuṭṭa, Jayamaṅgala, Triratna, Abhaya, Jaya and Girimānanda rests on general knowledge and has not been checked against a source.
+- Six chants are not in CST (4, 6, 13, 15, 18, and the verse form of 2). They need another source edition.
+- The list has not been checked against Lao or Cambodian practice, and has not yet been reviewed by the ITCC monks.
+- This list is a planning aid in the README. It is not a rail and must not be cited from `2-RAILS/`.
+
+Review and discussion: WeBuddhist-Data/pali-chanting-text#1.
 
 ## Getting started — pick your path
 
