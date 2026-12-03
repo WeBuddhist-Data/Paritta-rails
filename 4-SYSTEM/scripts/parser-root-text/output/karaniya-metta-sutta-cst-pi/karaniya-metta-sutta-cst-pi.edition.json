@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0501m.mul.xml"
+  },
+  "content": "Karaṇīyamatthakusalena, yantasantaṃ padaṃ abhisamecca;Sakko ujū ca suhujū ca, suvaco cassa mudu anatimānī.Santussako ca subharo ca, appakicco ca sallahukavutti;Santindriyo ca nipako ca, appagabbho kulesvananugiddho.Na ca khuddamācare kiñci, yena viññū pare upavadeyyuṃ;Sukhinova khemino hontu, sabbasattā bhavantu sukhitattā.Ye keci pāṇabhūtatthi, tasā vā thāvarā vanavasesā;Dīghā vā yeva mahantā, majjhimā rassakā aṇukathūlā.Diṭṭhā vā yeva adiṭṭhā, ye va dūre vasanti avidūre;Bhūtā va sambhavesī va, sabbasattā bhavantu sukhitattā.Na paro paraṃ nikubbetha, nātimaññetha katthaci na kañci;Byārosanā paṭighasaññā, nāññamaññassa dukkhamiccheyya.Mātā yathā niyaṃ puttamāyusā ekaputtamanurakkhe;Evampi sabbabhūtesu, mānasaṃ bhāvaye aparimāṇaṃ.Mettañca sabbalokasmi, mānasaṃ bhāvaye aparimāṇaṃ;Uddhaṃ adho ca tiriyañca, asambādhaṃ averamasapattaṃ.Tiṭṭhaṃ caraṃ nisinno va, sayāno yāvatāssa vitamiddho;Etaṃ satiṃ adhiṭṭheyya, brahmametaṃ vihāramidhamāhu.Diṭṭhiñca anupaggamma, sīlavā dassanena sampanno;Kāmesu vinaya gedhaṃ, na hi jātuggabbhaseyya puna retīti.Mettasuttaṃ niṭṭhitaṃ.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 54
+          },
+          {
+            "start": 54,
+            "end": 106
+          }
+        ],
+        "type": "verse",
+        "reference": "1"
+      },
+      {
+        "lines": [
+          {
+            "start": 106,
+            "end": 160
+          },
+          {
+            "start": 160,
+            "end": 215
+          }
+        ],
+        "type": "verse",
+        "reference": "2"
+      },
+      {
+        "lines": [
+          {
+            "start": 215,
+            "end": 269
+          },
+          {
+            "start": 269,
+            "end": 325
+          }
+        ],
+        "type": "verse",
+        "reference": "3"
+      },
+      {
+        "lines": [
+          {
+            "start": 325,
+            "end": 375
+          },
+          {
+            "start": 375,
+            "end": 426
+          }
+        ],
+        "type": "verse",
+        "reference": "4"
+      },
+      {
+        "lines": [
+          {
+            "start": 426,
+            "end": 477
+          },
+          {
+            "start": 477,
+            "end": 532
+          }
+        ],
+        "type": "verse",
+        "reference": "5"
+      },
+      {
+        "lines": [
+          {
+            "start": 532,
+            "end": 589
+          },
+          {
+            "start": 589,
+            "end": 643
+          }
+        ],
+        "type": "verse",
+        "reference": "6"
+      },
+      {
+        "lines": [
+          {
+            "start": 643,
+            "end": 691
+          },
+          {
+            "start": 691,
+            "end": 739
+          }
+        ],
+        "type": "verse",
+        "reference": "7"
+      },
+      {
+        "lines": [
+          {
+            "start": 739,
+            "end": 789
+          },
+          {
+            "start": 789,
+            "end": 842
+          }
+        ],
+        "type": "verse",
+        "reference": "8"
+      },
+      {
+        "lines": [
+          {
+            "start": 842,
+            "end": 896
+          },
+          {
+            "start": 896,
+            "end": 948
+          }
+        ],
+        "type": "verse",
+        "reference": "9"
+      },
+      {
+        "lines": [
+          {
+            "start": 948,
+            "end": 997
+          },
+          {
+            "start": 997,
+            "end": 1054
+          }
+        ],
+        "type": "verse",
+        "reference": "10"
+      },
+      {
+        "lines": [
+          {
+            "start": 1054,
+            "end": 1076
+          }
+        ],
+        "type": "back_matter",
+        "reference": "a"
+      }
+    ]
+  }
+}

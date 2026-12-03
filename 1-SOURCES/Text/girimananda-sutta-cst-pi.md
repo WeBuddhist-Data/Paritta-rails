@@ -5,7 +5,7 @@ language: Pali
 script: Roman
 file_type: root-text
 lang_tag: pi
-source_description: "Chaṭṭha Saṅgāyana Tipiṭaka (CST) edition, Vipassana Research Institute, Roman script: Aṅguttaranikāya, Dasakanipāta, Sacittavagga 10. Extracted from VipassanaTech/tipitaka-xml, romn/s0404m3.mul.xml, commit 09a5aa4; raw extract received into 0-INBOX/raw-data/cst/girimananda-sutta-cst-pi.txt. CST paragraph and verse numbers are carried in the block IDs (^N, or ^P-k where one CST paragraph number P covers several blocks) instead of in the text; variant-reading notes are footnotes ([^dN]), their text as in the edition."
+source_description: "Chaṭṭha Saṅgāyana Tipiṭaka (CST) edition, Vipassana Research Institute, Roman script: Aṅguttaranikāya, Dasakanipāta, Sacittavagga 10. Extracted from VipassanaTech/tipitaka-xml, romn/s0404m3.mul.xml, commit 09a5aa4; raw extract received into 0-INBOX/raw-data/cst/girimananda-sutta-cst-pi.txt. CST paragraph and verse numbers are carried in the block IDs (^N, or ^P-k where one CST paragraph number P covers several blocks) instead of in the text; variant-reading and reference notes are footnotes ([^fN]) at the place the edition prints them, their text as in the edition."
 source_url: https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0404m3.mul.xml
 verse_id_format: custom
 license: public
@@ -23,7 +23,7 @@ Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa
 
 ‘‘Āyasmā, bhante, girimānando ābādhiko hoti dukkhito bāḷhagilāno. Sādhu, bhante, bhagavā yenāyasmā girimānando tenupasaṅkamatu anukampaṃ upādāyā’’ti. ‘‘Sace kho tvaṃ, ānanda, girimānandassa bhikkhuno dasa saññā bhāseyyāsi, ṭhānaṃ kho panetaṃ vijjati yaṃ girimānandassa bhikkhuno dasa saññā sutvā so ābādho ṭhānaso paṭippassambheyya. ^60-2
 
-‘‘Katamā dasa? Aniccasaññā, anattasaññā, asubhasaññā, ādīnavasaññā, pahānasaññā, virāgasaññā, nirodhasaññā, sabbaloke anabhiratasaññā[^d1], sabbasaṅkhāresu anicchāsaññā, ānāpānassati. ^60-3
+‘‘Katamā dasa? Aniccasaññā, anattasaññā, asubhasaññā, ādīnavasaññā, pahānasaññā, virāgasaññā, nirodhasaññā, sabbaloke anabhiratasaññā[^f1], sabbasaṅkhāresu anicchāsaññā, ānāpānassati. ^60-3
 
 ‘‘Katamā cānanda, aniccasaññā? Idhānanda, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati – ‘rūpaṃ aniccaṃ, vedanā aniccā, saññā aniccā, saṅkhārā aniccā, viññāṇaṃ anicca’nti. Iti imesu pañcasu upādānakkhandhesu aniccānupassī viharati. Ayaṃ vuccatānanda, aniccasaññā. ^60-4
 
@@ -31,7 +31,7 @@ Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa
 
 ‘‘Katamā cānanda, asubhasaññā? Idhānanda, bhikkhu imameva kāyaṃ uddhaṃ pādatalā adho kesamatthakā tacapariyantaṃ pūraṃ nānāppakārassa asucino paccavekkhati – ‘atthi imasmiṃ kāye kesā lomā nakhā dantā taco maṃsaṃ nhāru aṭṭhi aṭṭhimiñjaṃ vakkaṃ hadayaṃ yakanaṃ kilomakaṃ pihakaṃ papphāsaṃ antaṃ antaguṇaṃ udariyaṃ karīsaṃ pittaṃ semhaṃ pubbo lohitaṃ sedo medo assu vasā kheḷo siṅghāṇikā lasikā mutta’nti. Iti imasmiṃ kāye asubhānupassī viharati. Ayaṃ vuccatānanda, asubhasaññā. ^60-6
 
-‘‘Katamā cānanda, ādīnavasaññā? Idhānanda, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati – ‘bahudukkho kho ayaṃ kāyo bahuādīnavo? Iti imasmiṃ kāye vividhā ābādhā uppajjanti, seyyathidaṃ – cakkhurogo sotarogo ghānarogo jivhārogo kāyarogo sīsarogo kaṇṇarogo mukharogo dantarogo oṭṭharogo kāso sāso pināso ḍāho[^d2] jaro kucchirogo mucchā pakkhandikā sūlā visūcikā kuṭṭhaṃ gaṇḍo kilāso soso apamāro daddu kaṇḍu kacchu nakhasā vitacchikā lohitaṃ pittaṃ[^d3] madhumeho aṃsā piḷakā bhagandalā pittasamuṭṭhānā ābādhā semhasamuṭṭhānā ābādhā vātasamuṭṭhānā ābādhā sannipātikā ābādhā utupariṇāmajā ābādhā visamaparihārajā ābādhā opakkamikā ābādhā kammavipākajā ābādhā sītaṃ uṇhaṃ jighacchā pipāsā uccāro passāvo’ti. Iti imasmiṃ kāye ādīnavānupassī viharati. Ayaṃ vuccatānanda, ādīnavasaññā. ^60-7
+‘‘Katamā cānanda, ādīnavasaññā? Idhānanda, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati – ‘bahudukkho kho ayaṃ kāyo bahuādīnavo? Iti imasmiṃ kāye vividhā ābādhā uppajjanti, seyyathidaṃ – cakkhurogo sotarogo ghānarogo jivhārogo kāyarogo sīsarogo kaṇṇarogo mukharogo dantarogo oṭṭharogo kāso sāso pināso ḍāho[^f2] jaro kucchirogo mucchā pakkhandikā sūlā visūcikā kuṭṭhaṃ gaṇḍo kilāso soso apamāro daddu kaṇḍu kacchu nakhasā vitacchikā lohitaṃ pittaṃ[^f3] madhumeho aṃsā piḷakā bhagandalā pittasamuṭṭhānā ābādhā semhasamuṭṭhānā ābādhā vātasamuṭṭhānā ābādhā sannipātikā ābādhā utupariṇāmajā ābādhā visamaparihārajā ābādhā opakkamikā ābādhā kammavipākajā ābādhā sītaṃ uṇhaṃ jighacchā pipāsā uccāro passāvo’ti. Iti imasmiṃ kāye ādīnavānupassī viharati. Ayaṃ vuccatānanda, ādīnavasaññā. ^60-7
 
 ‘‘Katamā cānanda, pahānasaññā? Idhānanda, bhikkhu uppannaṃ kāmavitakkaṃ nādhivāseti, pajahati, vinodeti, byantīkaroti, anabhāvaṃ gameti. Uppannaṃ byāpādavitakkaṃ nādhivāseti, pajahati, vinodeti, byantīkaroti, anabhāvaṃ gameti. Uppannaṃ vihiṃsāvitakkaṃ nādhivāseti, pajahati, vinodeti, byantīkaroti, anabhāvaṃ gameti. Uppannuppanne pāpake akusale dhamme nādhivāseti, pajahati, vinodeti, byantīkaroti, anabhāvaṃ gameti. Ayaṃ vuccatānanda, pahānasaññā. ^60-8
 
@@ -49,6 +49,6 @@ Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa
 
 Atha kho āyasmā ānando bhagavato santike imā dasa saññā uggahetvā yenāyasmā girimānando tenupasaṅkami; upasaṅkamitvā āyasmato girimānandassa imā dasa saññā abhāsi. Atha kho āyasmato girimānandassa dasa saññā sutvā so ābādho ṭhānaso paṭippassambhi. Vuṭṭhahi cāyasmā girimānando tamhā ābādhā. Tathā pahīno ca panāyasmato girimānandassa so ābādho ahosī’’ti. Dasamaṃ. ^60-15
 
-[^d1]: anabhiratisaññā (ka.)
-[^d2]: ḍaho (sī. syā.)
-[^d3]: lohitapittaṃ (sī.)
+[^f1]: anabhiratisaññā (ka.)
+[^f2]: ḍaho (sī. syā.)
+[^f3]: lohitapittaṃ (sī.)

@@ -5,7 +5,7 @@ language: Pali
 script: Roman
 file_type: root-text
 lang_tag: pi
-source_description: "Chaṭṭha Saṅgāyana Tipiṭaka (CST) edition, Vipassana Research Institute, Roman script: Khuddakanikāya, Khuddakapāṭha 5. Extracted from VipassanaTech/tipitaka-xml, romn/s0501m.mul.xml, commit 09a5aa4; raw extract received into 0-INBOX/raw-data/cst/mahamangala-sutta-cst-pi.txt. CST paragraph and verse numbers are carried in the block IDs (^N, or ^P-k where one CST paragraph number P covers several blocks) instead of in the text; variant-reading notes are footnotes ([^dN]), their text as in the edition."
+source_description: "Chaṭṭha Saṅgāyana Tipiṭaka (CST) edition, Vipassana Research Institute, Roman script: Khuddakanikāya, Khuddakapāṭha 5. Extracted from VipassanaTech/tipitaka-xml, romn/s0501m.mul.xml, commit 09a5aa4; raw extract received into 0-INBOX/raw-data/cst/mahamangala-sutta-cst-pi.txt. CST paragraph and verse numbers are carried in the block IDs (^N, or ^P-k where one CST paragraph number P covers several blocks) instead of in the text; variant-reading and reference notes are footnotes ([^fN]) at the place the edition prints them, their text as in the edition."
 source_url: https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0501m.mul.xml
 verse_id_format: verse
 license: public
@@ -25,10 +25,10 @@ Evaṃ me sutaṃ – ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
 Ākaṅkhamānā sotthānaṃ, brūhi maṅgalamuttamaṃ’’. ^2
 
 ‘‘Asevanā ca bālānaṃ, paṇḍitānañca sevanā;
-Pūjā ca pūjaneyyānaṃ[^d1], etaṃ maṅgalamuttamaṃ. ^3
+Pūjā ca pūjaneyyānaṃ[^f1], etaṃ maṅgalamuttamaṃ. ^3
 
 ‘‘Patirūpadesavāso ca, pubbe ca katapuññatā;
-Attasammāpaṇidhi[^d2] ca, etaṃ maṅgalamuttamaṃ. ^4
+Attasammāpaṇidhi[^f2] ca, etaṃ maṅgalamuttamaṃ. ^4
 
 ‘‘Bāhusaccañca sippañca, vinayo ca susikkhito;
 Subhāsitā ca yā vācā, etaṃ maṅgalamuttamaṃ. ^5
@@ -43,7 +43,7 @@ Anavajjāni kammāni, etaṃ maṅgalamuttamaṃ. ^7
 Appamādo ca dhammesu, etaṃ maṅgalamuttamaṃ. ^8
 
 ‘‘Gāravo ca nivāto ca, santuṭṭhi ca kataññutā;
-Kālena dhammassavanaṃ[^d3], etaṃ maṅgalamuttamaṃ. ^9
+Kālena dhammassavanaṃ[^f3], etaṃ maṅgalamuttamaṃ. ^9
 
 ‘‘Khantī ca sovacassatā, samaṇānañca dassanaṃ;
 Kālena dhammasākacchā, etaṃ maṅgalamuttamaṃ. ^10
@@ -59,6 +59,6 @@ Sabbattha sotthiṃ gacchanti, taṃ tesaṃ maṅgalamuttama’’nti. ^13
 
 Maṅgalasuttaṃ niṭṭhitaṃ. ^a
 
-[^d1]: pūjanīyānaṃ (sī. syā. kaṃ. pī.)
-[^d2]: atthasammāpaṇīdhī (katthaci)
-[^d3]: dhammassāvaṇaṃ (ka. sī.), dhammasavanaṃ (ka. sī.)
+[^f1]: pūjanīyānaṃ (sī. syā. kaṃ. pī.)
+[^f2]: atthasammāpaṇīdhī (katthaci)
+[^f3]: dhammassāvaṇaṃ (ka. sī.), dhammasavanaṃ (ka. sī.)

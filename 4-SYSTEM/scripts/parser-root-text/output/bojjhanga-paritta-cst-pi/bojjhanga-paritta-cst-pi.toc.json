@@ -1,0 +1,42 @@
+{
+  "sections": [
+    {
+      "title": {
+        "pi": "Bojjhaṅga Paritta"
+      },
+      "span": {
+        "start": 0,
+        "end": 3764
+      },
+      "subsections": [
+        {
+          "title": {
+            "pi": "Paṭhamagilānasuttaṃ"
+          },
+          "span": {
+            "start": 0,
+            "end": 1350
+          }
+        },
+        {
+          "title": {
+            "pi": "Dutiyagilānasuttaṃ"
+          },
+          "span": {
+            "start": 1350,
+            "end": 2736
+          }
+        },
+        {
+          "title": {
+            "pi": "Tatiyagilānasuttaṃ"
+          },
+          "span": {
+            "start": 2736,
+            "end": 3764
+          }
+        }
+      ]
+    }
+  ]
+}

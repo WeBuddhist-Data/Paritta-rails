@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0402m3.mul.xml"
+  },
+  "content": "‘‘Virūpakkhehi me mettaṃ, mettaṃ erāpathehi me;Chabyāputtehi me mettaṃ, mettaṃ kaṇhāgotamakehi ca.‘‘Apādakehi me mettaṃ, mettaṃ dvipādakehi me;Catuppadehi me mettaṃ, mettaṃ bahuppadehi me.‘‘Mā maṃ apādako hiṃsi, mā maṃ hiṃsi dvipādako;Mā maṃ catuppado hiṃsi, mā maṃ hiṃsi bahuppado.‘‘Sabbe sattā sabbe pāṇā, sabbe bhūtā ca kevalā;Sabbe bhadrāni passantu, mā kañci pāpamāgamā.‘‘Appamāṇo buddho, appamāṇo dhammo;Appamāṇo saṅgho, pamāṇavantāni sarīsapāni.‘‘Ahivicchikā satapadī, uṇṇanābhī sarabū mūsikā;Katā me rakkhā katā me parittā, paṭikkamantu bhūtāni;Sohaṃ namo bhagavato, namo sattannaṃ sammāsambuddhāna’’nti.sattamaṃ;",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 47
+          },
+          {
+            "start": 47,
+            "end": 98
+          }
+        ],
+        "type": "verse",
+        "reference": "67-1"
+      },
+      {
+        "lines": [
+          {
+            "start": 98,
+            "end": 143
+          },
+          {
+            "start": 143,
+            "end": 188
+          }
+        ],
+        "type": "verse",
+        "reference": "67-2"
+      },
+      {
+        "lines": [
+          {
+            "start": 188,
+            "end": 235
+          },
+          {
+            "start": 235,
+            "end": 282
+          }
+        ],
+        "type": "verse",
+        "reference": "67-3"
+      },
+      {
+        "lines": [
+          {
+            "start": 282,
+            "end": 330
+          },
+          {
+            "start": 330,
+            "end": 375
+          }
+        ],
+        "type": "verse",
+        "reference": "67-4"
+      },
+      {
+        "lines": [
+          {
+            "start": 375,
+            "end": 410
+          },
+          {
+            "start": 410,
+            "end": 452
+          }
+        ],
+        "type": "verse",
+        "reference": "67-5"
+      },
+      {
+        "lines": [
+          {
+            "start": 452,
+            "end": 500
+          },
+          {
+            "start": 500,
+            "end": 553
+          },
+          {
+            "start": 553,
+            "end": 612
+          }
+        ],
+        "type": "verse",
+        "reference": "67-6"
+      },
+      {
+        "lines": [
+          {
+            "start": 612,
+            "end": 621
+          }
+        ],
+        "type": "back_matter",
+        "reference": "a"
+      }
+    ]
+  }
+}

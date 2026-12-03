@@ -1,0 +1,313 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0501m.mul.xml"
+  },
+  "content": "Yānīdha bhūtāni samāgatāni, bhummāni vā yāni va antalikkhe;Sabbeva bhūtā sumanā bhavantu, athopi sakkacca suṇantu bhāsitaṃ.Tasmā hi bhūtā nisāmetha sabbe, mettaṃ karotha mānusiyā pajāya;Divā ca ratto ca haranti ye baliṃ, tasmā hi ne rakkhatha appamattā.Yaṃ kiñci vittaṃ idha vā huraṃ vā, saggesu vā yaṃ ratanaṃ paṇītaṃ;Na no samaṃ atthi tathāgatena, idampi buddhe ratanaṃ paṇītaṃ;Etena saccena suvatthi hotu.Khayaṃ virāgaṃ amataṃ paṇītaṃ, yadajjhagā sakyamunī samāhito;Na tena dhammena samatthi kiñci, idampi dhamme ratanaṃ paṇītaṃ;Etena saccena suvatthi hotu.Yaṃ buddhaseṭṭho parivaṇṇayī suciṃ, samādhimānantarikaññamāhu;Samādhinā tena samo na vijjati, idampi dhamme ratanaṃ paṇītaṃ;Etena saccena suvatthi hotu.Ye puggalā aṭṭha sataṃ pasatthā, cattāri etāni yugāni honti;Te dakkhiṇeyyā sugatassa sāvakā, etesu dinnāni mahapphalāni;Idampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Ye suppayuttā manasā daḷhena, nikkāmino gotamasāsanamhi;Te pattipattā amataṃ vigayha, laddhā mudhā nibbutiṃ bhuñjamānā;Idampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Yathindakhīlo pathavissito siyā, catubbhi vātehi asampakampiyo;Tathūpamaṃ sappurisaṃ vadāmi, yo ariyasaccāni avecca passati;Idampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Ye ariyasaccāni vibhāvayanti, gambhīrapaññena sudesitāni;Kiñcāpi te honti bhusaṃ pamattā, na te bhavaṃ aṭṭhamamādiyanti;Idampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Sahāvassa dassanasampadāya, tayassu dhammā jahitā bhavanti;Sakkāyadiṭṭhī vicikicchitañca, sīlabbataṃ vāpi yadatthi kiñci.Catūhapāyehi ca vippamutto, chaccābhiṭhānāni abhabba kātuṃ;Idampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Kiñcāpi so kamma karoti pāpakaṃ, kāyena vācā uda cetasā vā;Abhabba so tassa paṭicchadāya, abhabbatā diṭṭhapadassa vuttā;Idampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Vanappagumbe yatha phussitagge, gimhānamāse paṭhamasmiṃ gimhe;Tathūpamaṃ dhammavaraṃ adesayi, nibbānagāmiṃ paramaṃ hitāya;Idampi buddhe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Varo varaññū varado varāharo, anuttaro dhammavaraṃ adesayi;Idampi buddhe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Khīṇaṃ purāṇaṃ nava natthi sambhavaṃ, virattacittāyatike bhavasmiṃ;Te khīṇabījā avirūḷhichandā, nibbanti dhīrā yathāyaṃ padīpo;Idampi saṅghe ratanaṃ paṇītaṃ, etena saccena suvatthi hotu.Yānīdha bhūtāni samāgatāni, bhummāni vā yāni va antalikkhe;Tathāgataṃ devamanussapūjitaṃ, buddhaṃ namassāma suvatthi hotu.Yānīdha bhūtāni samāgatāni, bhummāni vā yāni va antalikkhe;Tathāgataṃ devamanussapūjitaṃ, dhammaṃ namassāma suvatthi hotu.Yānīdha bhūtāni samāgatāni, bhummāni vā yāni va antalikkhe;Tathāgataṃ devamanussapūjitaṃ, saṅghaṃ namassāma suvatthi hotūti.Ratanasuttaṃ niṭṭhitaṃ.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 59
+          },
+          {
+            "start": 59,
+            "end": 123
+          }
+        ],
+        "type": "verse",
+        "reference": "1"
+      },
+      {
+        "lines": [
+          {
+            "start": 123,
+            "end": 186
+          },
+          {
+            "start": 186,
+            "end": 253
+          }
+        ],
+        "type": "verse",
+        "reference": "2"
+      },
+      {
+        "lines": [
+          {
+            "start": 253,
+            "end": 319
+          },
+          {
+            "start": 319,
+            "end": 380
+          },
+          {
+            "start": 380,
+            "end": 408
+          }
+        ],
+        "type": "verse",
+        "reference": "3"
+      },
+      {
+        "lines": [
+          {
+            "start": 408,
+            "end": 469
+          },
+          {
+            "start": 469,
+            "end": 532
+          },
+          {
+            "start": 532,
+            "end": 560
+          }
+        ],
+        "type": "verse",
+        "reference": "4"
+      },
+      {
+        "lines": [
+          {
+            "start": 560,
+            "end": 622
+          },
+          {
+            "start": 622,
+            "end": 684
+          },
+          {
+            "start": 684,
+            "end": 712
+          }
+        ],
+        "type": "verse",
+        "reference": "5"
+      },
+      {
+        "lines": [
+          {
+            "start": 712,
+            "end": 772
+          },
+          {
+            "start": 772,
+            "end": 832
+          },
+          {
+            "start": 832,
+            "end": 891
+          }
+        ],
+        "type": "verse",
+        "reference": "6"
+      },
+      {
+        "lines": [
+          {
+            "start": 891,
+            "end": 947
+          },
+          {
+            "start": 947,
+            "end": 1010
+          },
+          {
+            "start": 1010,
+            "end": 1069
+          }
+        ],
+        "type": "verse",
+        "reference": "7"
+      },
+      {
+        "lines": [
+          {
+            "start": 1069,
+            "end": 1132
+          },
+          {
+            "start": 1132,
+            "end": 1193
+          },
+          {
+            "start": 1193,
+            "end": 1252
+          }
+        ],
+        "type": "verse",
+        "reference": "8"
+      },
+      {
+        "lines": [
+          {
+            "start": 1252,
+            "end": 1309
+          },
+          {
+            "start": 1309,
+            "end": 1372
+          },
+          {
+            "start": 1372,
+            "end": 1431
+          }
+        ],
+        "type": "verse",
+        "reference": "9"
+      },
+      {
+        "lines": [
+          {
+            "start": 1431,
+            "end": 1490
+          },
+          {
+            "start": 1490,
+            "end": 1552
+          }
+        ],
+        "type": "verse",
+        "reference": "10"
+      },
+      {
+        "lines": [
+          {
+            "start": 1552,
+            "end": 1611
+          },
+          {
+            "start": 1611,
+            "end": 1670
+          }
+        ],
+        "type": "verse",
+        "reference": "11"
+      },
+      {
+        "lines": [
+          {
+            "start": 1670,
+            "end": 1729
+          },
+          {
+            "start": 1729,
+            "end": 1790
+          },
+          {
+            "start": 1790,
+            "end": 1849
+          }
+        ],
+        "type": "verse",
+        "reference": "12"
+      },
+      {
+        "lines": [
+          {
+            "start": 1849,
+            "end": 1911
+          },
+          {
+            "start": 1911,
+            "end": 1971
+          },
+          {
+            "start": 1971,
+            "end": 2030
+          }
+        ],
+        "type": "verse",
+        "reference": "13"
+      },
+      {
+        "lines": [
+          {
+            "start": 2030,
+            "end": 2089
+          },
+          {
+            "start": 2089,
+            "end": 2148
+          }
+        ],
+        "type": "verse",
+        "reference": "14"
+      },
+      {
+        "lines": [
+          {
+            "start": 2148,
+            "end": 2215
+          },
+          {
+            "start": 2215,
+            "end": 2275
+          },
+          {
+            "start": 2275,
+            "end": 2334
+          }
+        ],
+        "type": "verse",
+        "reference": "15"
+      },
+      {
+        "lines": [
+          {
+            "start": 2334,
+            "end": 2393
+          },
+          {
+            "start": 2393,
+            "end": 2456
+          }
+        ],
+        "type": "verse",
+        "reference": "16"
+      },
+      {
+        "lines": [
+          {
+            "start": 2456,
+            "end": 2515
+          },
+          {
+            "start": 2515,
+            "end": 2578
+          }
+        ],
+        "type": "verse",
+        "reference": "17"
+      },
+      {
+        "lines": [
+          {
+            "start": 2578,
+            "end": 2637
+          },
+          {
+            "start": 2637,
+            "end": 2702
+          }
+        ],
+        "type": "verse",
+        "reference": "18"
+      },
+      {
+        "lines": [
+          {
+            "start": 2702,
+            "end": 2725
+          }
+        ],
+        "type": "back_matter",
+        "reference": "a"
+      }
+    ]
+  }
+}

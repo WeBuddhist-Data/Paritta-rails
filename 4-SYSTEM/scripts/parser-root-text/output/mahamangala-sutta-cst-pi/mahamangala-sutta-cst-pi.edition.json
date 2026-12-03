@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0501m.mul.xml"
+  },
+  "content": "Evaṃ me sutaṃ – ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitā kho sā devatā bhagavantaṃ gāthāya ajjhabhāsi –‘‘Bahū devā manussā ca, maṅgalāni acintayuṃ;Ākaṅkhamānā sotthānaṃ, brūhi maṅgalamuttamaṃ’’.‘‘Asevanā ca bālānaṃ, paṇḍitānañca sevanā;Pūjā ca pūjaneyyānaṃ, etaṃ maṅgalamuttamaṃ.‘‘Patirūpadesavāso ca, pubbe ca katapuññatā;Attasammāpaṇidhi ca, etaṃ maṅgalamuttamaṃ.‘‘Bāhusaccañca sippañca, vinayo ca susikkhito;Subhāsitā ca yā vācā, etaṃ maṅgalamuttamaṃ.‘‘Mātāpitu upaṭṭhānaṃ, puttadārassa saṅgaho;Anākulā ca kammantā, etaṃ maṅgalamuttamaṃ.‘‘Dānañca dhammacariyā ca, ñātakānañca saṅgaho;Anavajjāni kammāni, etaṃ maṅgalamuttamaṃ.‘‘Āratī viratī pāpā, majjapānā ca saṃyamo;Appamādo ca dhammesu, etaṃ maṅgalamuttamaṃ.‘‘Gāravo ca nivāto ca, santuṭṭhi ca kataññutā;Kālena dhammassavanaṃ, etaṃ maṅgalamuttamaṃ.‘‘Khantī ca sovacassatā, samaṇānañca dassanaṃ;Kālena dhammasākacchā, etaṃ maṅgalamuttamaṃ.‘‘Tapo ca brahmacariyañca, ariyasaccāna dassanaṃ;Nibbānasacchikiriyā ca, etaṃ maṅgalamuttamaṃ.‘‘Phuṭṭhassa lokadhammehi, cittaṃ yassa na kampati;Asokaṃ virajaṃ khemaṃ, etaṃ maṅgalamuttamaṃ.‘‘Etādisāni katvāna, sabbatthamaparājitā;Sabbattha sotthiṃ gacchanti, taṃ tesaṃ maṅgalamuttama’’nti.Maṅgalasuttaṃ niṭṭhitaṃ.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 333
+          }
+        ],
+        "type": "verse",
+        "reference": "1"
+      },
+      {
+        "lines": [
+          {
+            "start": 333,
+            "end": 377
+          },
+          {
+            "start": 377,
+            "end": 424
+          }
+        ],
+        "type": "verse",
+        "reference": "2"
+      },
+      {
+        "lines": [
+          {
+            "start": 424,
+            "end": 466
+          },
+          {
+            "start": 466,
+            "end": 509
+          }
+        ],
+        "type": "verse",
+        "reference": "3"
+      },
+      {
+        "lines": [
+          {
+            "start": 509,
+            "end": 553
+          },
+          {
+            "start": 553,
+            "end": 595
+          }
+        ],
+        "type": "verse",
+        "reference": "4"
+      },
+      {
+        "lines": [
+          {
+            "start": 595,
+            "end": 641
+          },
+          {
+            "start": 641,
+            "end": 684
+          }
+        ],
+        "type": "verse",
+        "reference": "5"
+      },
+      {
+        "lines": [
+          {
+            "start": 684,
+            "end": 728
+          },
+          {
+            "start": 728,
+            "end": 770
+          }
+        ],
+        "type": "verse",
+        "reference": "6"
+      },
+      {
+        "lines": [
+          {
+            "start": 770,
+            "end": 817
+          },
+          {
+            "start": 817,
+            "end": 858
+          }
+        ],
+        "type": "verse",
+        "reference": "7"
+      },
+      {
+        "lines": [
+          {
+            "start": 858,
+            "end": 900
+          },
+          {
+            "start": 900,
+            "end": 943
+          }
+        ],
+        "type": "verse",
+        "reference": "8"
+      },
+      {
+        "lines": [
+          {
+            "start": 943,
+            "end": 989
+          },
+          {
+            "start": 989,
+            "end": 1033
+          }
+        ],
+        "type": "verse",
+        "reference": "9"
+      },
+      {
+        "lines": [
+          {
+            "start": 1033,
+            "end": 1079
+          },
+          {
+            "start": 1079,
+            "end": 1123
+          }
+        ],
+        "type": "verse",
+        "reference": "10"
+      },
+      {
+        "lines": [
+          {
+            "start": 1123,
+            "end": 1172
+          },
+          {
+            "start": 1172,
+            "end": 1217
+          }
+        ],
+        "type": "verse",
+        "reference": "11"
+      },
+      {
+        "lines": [
+          {
+            "start": 1217,
+            "end": 1268
+          },
+          {
+            "start": 1268,
+            "end": 1312
+          }
+        ],
+        "type": "verse",
+        "reference": "12"
+      },
+      {
+        "lines": [
+          {
+            "start": 1312,
+            "end": 1353
+          },
+          {
+            "start": 1353,
+            "end": 1412
+          }
+        ],
+        "type": "verse",
+        "reference": "13"
+      },
+      {
+        "lines": [
+          {
+            "start": 1412,
+            "end": 1436
+          }
+        ],
+        "type": "back_matter",
+        "reference": "a"
+      }
+    ]
+  }
+}

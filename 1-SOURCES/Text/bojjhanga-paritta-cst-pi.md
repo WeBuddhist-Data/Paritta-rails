@@ -5,7 +5,7 @@ language: Pali
 script: Roman
 file_type: root-text
 lang_tag: pi
-source_description: "Chaṭṭha Saṅgāyana Tipiṭaka (CST) edition, Vipassana Research Institute, Roman script: Saṃyuttanikāya, Mahāvagga, Bojjhaṅgasaṃyutta, Gilānavagga 4–6. Extracted from VipassanaTech/tipitaka-xml, romn/s0305m.mul.xml, commit 09a5aa4; raw extract received into 0-INBOX/raw-data/cst/bojjhanga-paritta-cst-pi.txt. CST paragraph and verse numbers are carried in the block IDs (^N, or ^P-k where one CST paragraph number P covers several blocks) instead of in the text; variant-reading notes are footnotes ([^dN]), their text as in the edition."
+source_description: "Chaṭṭha Saṅgāyana Tipiṭaka (CST) edition, Vipassana Research Institute, Roman script: Saṃyuttanikāya, Mahāvagga, Bojjhaṅgasaṃyutta, Gilānavagga 4–6. Extracted from VipassanaTech/tipitaka-xml, romn/s0305m.mul.xml, commit 09a5aa4; raw extract received into 0-INBOX/raw-data/cst/bojjhanga-paritta-cst-pi.txt. CST paragraph and verse numbers are carried in the block IDs (^N, or ^P-k where one CST paragraph number P covers several blocks) instead of in the text; variant-reading and reference notes are footnotes ([^fN]) at the place the edition prints them, their text as in the edition."
 source_url: https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0305m.mul.xml
 verse_id_format: custom
 license: public
@@ -21,7 +21,7 @@ copyright:
 
 ## Paṭhamagilānasuttaṃ ^195-0
 
-Ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tena kho pana samayena āyasmā mahākassapo pippaliguhāyaṃ[^d1] viharati ābādhiko dukkhito bāḷhagilāno. Atha kho bhagavā sāyanhasamayaṃ paṭisallānā vuṭṭhito yenāyasmā mahākassapo tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Nisajja kho bhagavā āyasmantaṃ mahākassapaṃ etadavoca – ^195-1
+Ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tena kho pana samayena āyasmā mahākassapo pippaliguhāyaṃ[^f1] viharati ābādhiko dukkhito bāḷhagilāno. Atha kho bhagavā sāyanhasamayaṃ paṭisallānā vuṭṭhito yenāyasmā mahākassapo tenupasaṅkami; upasaṅkamitvā paññatte āsane nisīdi. Nisajja kho bhagavā āyasmantaṃ mahākassapaṃ etadavoca – ^195-1
 
 ‘‘Kacci te, kassapa, khamanīyaṃ kacci yāpanīyaṃ? Kacci dukkhā vedanā paṭikkamanti, no abhikkamanti; paṭikkamosānaṃ paññāyati, no abhikkamo’’ti? ‘‘Na me, bhante, khamanīyaṃ, na yāpanīyaṃ. Bāḷhā me dukkhā vedanā abhikkamanti, no paṭikkamanti; abhikkamosānaṃ paññāyati, no paṭikkamo’’ti. ^195-2
 
@@ -47,4 +47,4 @@ Ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane kalandakanivāpe. Tena k
 
 Idamavocāyasmā cundo. Samanuñño satthā ahosi. Vuṭṭhahi ca bhagavā tamhā ābādhā. Tathāpahīno ca bhagavato so ābādho ahosīti. Chaṭṭhaṃ. ^197-3
 
-[^d1]: vipphaliguhāyaṃ (sī.)
+[^f1]: vipphaliguhāyaṃ (sī.)

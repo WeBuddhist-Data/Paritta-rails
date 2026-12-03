@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0513m.mul.xml"
+  },
+  "content": "Udetayaṃ cakkhumā ekarājā, harissavaṇṇo pathavippabhāso;Taṃ taṃ namassāmi harissavaṇṇaṃ pathavippabhāsaṃ, tayājja guttā viharemu divasaṃ.Ye brāhmaṇā vedagū sabbadhamme, te me namo te ca maṃ pālayantu;Namatthu buddhānaṃ namatthu bodhiyā, namo vimuttānaṃ namo vimuttiyā;Imaṃ so parittaṃ katvā, moro carati esanā.Apetayaṃ cakkhumā ekarājā, harissavaṇṇo pathavippabhāso;Taṃ taṃ nammassāmi harissavaṇṇaṃ pathavippabhāsaṃ, tayājja guttā viharemu rattiṃ.Ye brāhmaṇā vedagū sabbadhamme, te me namo te ca maṃ pālayantu;Namatthu buddhānaṃ namatthu bodhiyā, namo vimuttānaṃ namo vimuttiyā;Imaṃ so parittaṃ katvā, moro vāsamakappayīti.Morajātakaṃ navamaṃ.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 56
+          },
+          {
+            "start": 56,
+            "end": 137
+          },
+          {
+            "start": 137,
+            "end": 200
+          },
+          {
+            "start": 200,
+            "end": 268
+          },
+          {
+            "start": 268,
+            "end": 310
+          }
+        ],
+        "type": "verse",
+        "reference": "17"
+      },
+      {
+        "lines": [
+          {
+            "start": 310,
+            "end": 366
+          },
+          {
+            "start": 366,
+            "end": 447
+          },
+          {
+            "start": 447,
+            "end": 510
+          },
+          {
+            "start": 510,
+            "end": 578
+          },
+          {
+            "start": 578,
+            "end": 623
+          }
+        ],
+        "type": "verse",
+        "reference": "18"
+      },
+      {
+        "lines": [
+          {
+            "start": 623,
+            "end": 643
+          }
+        ],
+        "type": "back_matter",
+        "reference": "a"
+      }
+    ]
+  }
+}

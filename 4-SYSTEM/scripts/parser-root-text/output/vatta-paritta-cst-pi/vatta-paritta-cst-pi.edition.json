@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0512m.mul.xml"
+  },
+  "content": "‘‘‘Atthi loke sīlaguṇo, saccaṃ soceyyanuddayā;Tena saccena kāhāmi, saccakiriyamuttamaṃ.‘‘‘Āvejjetvā dhammabalaṃ, saritvā pubbake jine;Saccabalamavassāya, saccakiriyamakāsahaṃ.‘‘‘Santi pakkhā apatanā, santi pādā avañcanā;Mātāpitā ca nikkhantā, jātaveda paṭikkama’.‘‘Sahasacce kate mayhaṃ, mahāpajjalito sikhī;Vajjesi soḷasakarīsāni, udakaṃ patvā yathā sikhī;Saccena me samo natthi, esā me saccapāramī’’ti.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 46
+          },
+          {
+            "start": 46,
+            "end": 87
+          }
+        ],
+        "type": "verse",
+        "reference": "79"
+      },
+      {
+        "lines": [
+          {
+            "start": 87,
+            "end": 134
+          },
+          {
+            "start": 134,
+            "end": 175
+          }
+        ],
+        "type": "verse",
+        "reference": "80"
+      },
+      {
+        "lines": [
+          {
+            "start": 175,
+            "end": 220
+          },
+          {
+            "start": 220,
+            "end": 263
+          }
+        ],
+        "type": "verse",
+        "reference": "81"
+      },
+      {
+        "lines": [
+          {
+            "start": 263,
+            "end": 308
+          },
+          {
+            "start": 308,
+            "end": 357
+          },
+          {
+            "start": 357,
+            "end": 404
+          }
+        ],
+        "type": "verse",
+        "reference": "82"
+      }
+    ]
+  }
+}
