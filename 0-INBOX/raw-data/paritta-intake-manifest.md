@@ -92,3 +92,18 @@ For each reviewed raw file: run `raw-to-sources` with `--type root`, then the fo
 - CST files: frontmatter added, `status: 0-raw`, body identical to the raw extract (not segmented, no block IDs). Cleaning logs are in `0-INBOX/temp/<file>/`.
 - pali-chanting-text files: copied byte for byte, including their frontmatter, block IDs and platform identifiers; only the filename changed to this vault's naming rule.
 - The decisions listed in sections 1 and 2 are still open.
+
+## 6. Cut to the commonly chanted length (2026-12-03)
+
+At the project owner's request, four CST source files now hold only the portion that is commonly chanted. The full extracts stay in `0-INBOX/raw-data/cst/`.
+
+| Source file | What it holds now |
+|---|---|
+| `1-SOURCES/Text/khandha-paritta-cst-pi.md` | The verses only, from 'Virūpakkhehi me mettaṃ' to the end of the sutta; the prose introduction (paragraph 67) is left out |
+| `1-SOURCES/Text/vatta-paritta-cst-pi.md` | Verses 79–82 only, from 'Atthi loke sīlaguṇo' to 'esā me saccapāramī'; verses 72–78 are left out |
+| `1-SOURCES/Text/atanatiya-paritta-cst-pi.md` | Paragraph 277 only, the homage verses to the seven Buddhas from 'Vipassissa ca namatthu' to 'mahantaṃ vītasāradaṃ'; the rest of the sutta is left out. The longer chanted Āṭānāṭiya paritta contains verses that are not in CST; it is in atanatiya-sutta-pi.md |
+| `1-SOURCES/Text/angulimala-paritta-cst-pi.md` | One sentence only, Aṅgulimāla's statement of truth 'yatohaṃ, bhagini, ariyāya jātiyā jāto … sotthi gabbhassā', taken from paragraph 351 as he speaks it; the rest of the sutta is left out |
+
+- The cut points come from general knowledge of how these parittas are chanted, checked against the chanted Khandha and Āṭānāṭiya texts in pali-chanting-text. **They should be confirmed by a monk or chanting specialist.**
+- Added `1-SOURCES/Text/atanatiya-sutta-pi.md`, the chanted Āṭānāṭiya paritta copied unchanged from pali-chanting-text, because most of its verses are not in CST.
+- Dhajagga and Girimānanda are left as full suttas, since they are normally chanted in full.
