@@ -10,22 +10,22 @@ Scratch note, not authoritative. Compared against the 19 files in `1-SOURCES/Tex
 
 ### A. Chants on this list (14)
 
-| # | Chant (as on list) | Session | Text in `1-SOURCES/Text/`? | Audio link on list? |
-|---|---|---|---|---|
-| 1 | Ratana Sutta | Morning | ✅ `ratana-sutta-cst-pi.md` | ✅ YouTube (Priya Barua) — https://youtu.be/tyj94itTwIA |
-| 2 | Mahāmaṅgala Sutta | Morning | ✅ `mahamangala-sutta-cst-pi.md` | ✅ YouTube — https://youtu.be/-XZYgMzXcEo |
-| 3 | Karaṇīya Mettā Sutta | Morning | ✅ `karaniya-metta-sutta-cst-pi.md` | ✅ YouTube — https://youtu.be/YOlXd-WVNwo |
-| 4 | Jinapañjara Gāthā | Morning | ✅ `jinapanjara-paritta-pi.md` | ✅ YouTube — https://youtu.be/oJq2zGxerV8 |
-| 5 | Āṭānāṭiya Sutta | Morning | ✅ `atanatiya-sutta-pi.md` (chanted form) + `atanatiya-paritta-cst-pi.md` (CST excerpt) | ✅ YouTube — https://youtu.be/bQEVr6_L1Qo |
-| 6 | Parābhava Sutta | Evening | ❌ **missing** | ✅ YouTube — https://youtu.be/lwsXepRtSSE |
-| 7 | Aṭṭhavīsati Paritta ("Atthavisati sutta") | Evening | ❌ **missing** | ✅ YouTube — https://youtu.be/HKSsUBLc74U |
-| 8 | Sīvali Paritta ("Sivali sutta") | Evening | ❌ **missing** | ✅ YouTube — https://youtu.be/huX9w2B8ZWw |
-| 9 | Jayamaṅgala Aṭṭhagāthā | Evening | ✅ `jayamangala-atthagatha-pi.md` | ✅ YouTube — https://youtu.be/DDYxn5IYca0 |
-| 10 | Nidhikaṇḍa Sutta | Evening (?) | ❌ **missing** | ❌ none — Bodhimaggo recording |
-| 11 | Salla Sutta | Evening (?) | ❌ **missing** | ❌ none — Bodhimaggo recording |
-| 12 | Tirokuṭṭa Sutta | Evening (?) | ✅ `tirokutta-sutta-cst-pi.md` | ❌ none — Bodhimaggo recording |
-| 13 | Mettā Bhāvanā | Evening (?) | ❌ **missing** (needs a source text) | ❌ none — Bodhimaggo recording |
-| 14 | Bojjhaṅga Sutta | Evening (?) | ✅ `bojjhanga-sutta-pi.md` (chanted form) + `bojjhanga-paritta-cst-pi.md` (CST) | ❌ none — Bodhimaggo recording |
+| # | Chant (as on list) | Session | Text in `1-SOURCES/Text/`? | Audio link on list?                                                                                                |
+| --- | ----------------------------------------- | ----------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| 1 | Ratana Sutta | Morning | ✅ `ratana-sutta-cst-pi.md` | ✅ YouTube (Priya Barua) — https://youtu.b[https://youtu.be/tyj94itTwIA](https://youtu.be/tyj94itTwIA)e/tyj94itTwIA |
+| 2 | Mahāmaṅgala Sutta | Morning | ✅ `mahamangala-sutta-cst-pi.md` | ✅ YouTube — https://youtu.be/-XZYgMzXcEo                                                                           |
+| 3 | Karaṇīya Mettā Sutta | Morning | ✅ `karaniya-metta-sutta-cst-pi.md` | ✅ YouTube — https://youtu.be/YOlXd-WVNwo                                                                           |
+| 4 | Jinapañjara Gāthā | Morning | ✅ `jinapanjara-paritta-pi.md` | ✅ YouTube — https://youtu.be/oJq2zGxerV8                                                                           |
+| 5 | Āṭānāṭiya Sutta | Morning | ✅ `atanatiya-sutta-pi.md` (chanted form) + `atanatiya-paritta-cst-pi.md` (CST excerpt) | ✅ YouTube — https://youtu.be/bQEVr6_L1Qo                                                                           |
+| 6 | Parābhava Sutta | Evening | ❌ **missing** | ✅ YouTube — https://youtu.be/lwsXepRtSSE                                                                           |
+| 7 | Aṭṭhavīsati Paritta ("Atthavisati sutta") | Evening | ❌ **missing** | ✅ YouTube — https://youtu.be/HKSsUBLc74U                                                                           |
+| 8 | Sīvali Paritta ("Sivali sutta") | Evening | ❌ **missing** | ✅ YouTube — https://youtu.be/huX9w2B8ZWw                                                                           |
+| 9 | Jayamaṅgala Aṭṭhagāthā | Evening | ✅ `jayamangala-atthagatha-pi.md` | ✅ YouTube — https://youtu.be/DDYxn5IYca0                                                                           |
+| 10 | Nidhikaṇḍa Sutta | Evening (?) | ❌ **missing** | ❌ none — Bodhimaggo recording                                                                                      |
+| 11 | Salla Sutta | Evening (?) | ❌ **missing** | ❌ none — Bodhimaggo recording                                                                                      |
+| 12 | Tirokuṭṭa Sutta | Evening (?) | ✅ `tirokutta-sutta-cst-pi.md` | ❌ none — Bodhimaggo recording                                                                                      |
+| 13 | Mettā Bhāvanā | Evening (?) | ❌ **missing** (needs a source text) | ❌ none — Bodhimaggo recording                                                                                      |
+| 14 | Bojjhaṅga Sutta | Evening (?) | ✅ `bojjhanga-sutta-pi.md` (chanted form) + `bojjhanga-paritta-cst-pi.md` (CST) | ❌ none — Bodhimaggo recording                                                                                      |
 
 Summary: 9 of 14 have a text in the vault; 5 are missing (Parābhava, Aṭṭhavīsati, Sīvali, Nidhikaṇḍa, Salla) plus Mettā Bhāvanā needs a source. 9 of 14 have a YouTube link; 5 have none.
 
