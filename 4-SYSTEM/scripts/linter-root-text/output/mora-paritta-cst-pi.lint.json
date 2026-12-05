@@ -1,0 +1,43 @@
+{
+  "status": "ok",
+  "source": "mora-paritta-cst-pi.md",
+  "validated_at": "2026-12-03T18:01:29.569545+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "translation_of: not set (optional)",
+    "source: source_url = 'https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0513m.mul.xml'",
+    "durchens: 3 from 3 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 1 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "segment 2 (^17): footnote [^d1] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'pathavippabhāso'",
+    "segment 2 (^17): footnote [^d2] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'buddhānaṃ'",
+    "segment 2 (^17): footnote [^d3] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'vimuttānaṃ'"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "pi": "Morajātakaṃ"
+    },
+    "alt_titles": [
+      {
+        "pi": "Mora Paritta"
+      }
+    ],
+    "language": "pi",
+    "commentary_of": null,
+    "translation_of": null,
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": [
+      "296WZOr8MXWteSqBBI7pl",
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}
