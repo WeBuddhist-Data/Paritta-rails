@@ -1,20 +1,18 @@
 {
   "status": "ok",
-  "source": "dhajagga-paritta-cst-pi.md",
-  "validated_at": "2026-12-03T18:01:29.556448+00:00",
+  "source": "1-SOURCES/Text/dhajagga-paritta-cst-pi.md",
+  "validated_at": "2026-12-03T19:14:12.486509+00:00",
   "notes": [
     "wiki: not set (optional)",
     "date: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "source: source_url = 'https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0301m.mul.xml'",
-    "durchens: 2 from 2 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "durchens: 0 from 0 durchen definition(s); footnotes: 2 from 2 footnote definition(s), placed by position",
     "toc: 1 headers found"
   ],
   "warnings": [
-    "contributions: author/translator missing — ignored for now",
-    "segment 8 (^249-7): footnote [^d1] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'pahīyetha'",
-    "segment 14 (^249-13): footnote [^d2] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'bhikkhavo;Anussaretha'"
+    "contributions: author/translator missing — ignored for now"
   ],
   "text_input": {
     "bdrc": null,

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0202m.mul.xml"
+  },
+  "content": "‘‘yatohaṃ, bhagini, ariyāya jātiyā jāto, nābhijānāmi sañcicca pāṇaṃ jīvitā voropetā, tena saccena sotthi te hotu, sotthi gabbhassā’’ti.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 135
+          }
+        ],
+        "type": "verse",
+        "reference": "0-1"
+      }
+    ]
+  }
+}

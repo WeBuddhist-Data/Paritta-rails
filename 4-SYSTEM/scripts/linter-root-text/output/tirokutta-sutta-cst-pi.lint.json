@@ -1,23 +1,18 @@
 {
   "status": "ok",
-  "source": "tirokutta-sutta-cst-pi.md",
-  "validated_at": "2026-12-03T18:01:29.577443+00:00",
+  "source": "1-SOURCES/Text/tirokutta-sutta-cst-pi.md",
+  "validated_at": "2026-12-03T19:14:13.532365+00:00",
   "notes": [
     "wiki: not set (optional)",
     "date: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "source: source_url = 'https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0501m.mul.xml'",
-    "durchens: 5 from 5 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "durchens: 0 from 0 durchen definition(s); footnotes: 5 from 5 footnote definition(s), placed by position",
     "toc: 1 headers found"
   ],
   "warnings": [
-    "contributions: author/translator missing — ignored for now",
-    "segment 7 (^6): footnote [^d1] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'kasi'",
-    "segment 7 (^6): footnote [^d2] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'kayokayaṃ'",
-    "segment 7 (^6): footnote [^d3] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'kālaṅkatā'",
-    "segment 10 (^9): footnote [^d4] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'ñātimittā'",
-    "segment 13 (^12): footnote [^d5] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'bhikkhūnamanuppadinnaṃ'"
+    "contributions: author/translator missing — ignored for now"
   ],
   "text_input": {
     "bdrc": null,

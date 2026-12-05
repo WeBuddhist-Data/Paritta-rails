@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0402m2.mul.xml"
+  },
+  "content": "‘‘Ye, bhikkhave, sattā pubbaṇhasamayaṃ kāyena sucaritaṃ caranti, vācāya sucaritaṃ caranti, manasā sucaritaṃ caranti, supubbaṇho, bhikkhave, tesaṃ sattānaṃ.‘‘Ye, bhikkhave, sattā majjhanhikasamayaṃ kāyena sucaritaṃ caranti, vācāya sucaritaṃ caranti, manasā sucaritaṃ caranti, sumajjhanhiko, bhikkhave, tesaṃ sattānaṃ.‘‘Ye, bhikkhave, sattā sāyanhasamayaṃ kāyena sucaritaṃ caranti, vācāya sucaritaṃ caranti, manasā sucaritaṃ caranti, susāyanho, bhikkhave, tesaṃ sattāna’’nti.‘‘Sunakkhattaṃ sumaṅgalaṃ, suppabhātaṃ suhuṭṭhitaṃ;Sukhaṇo sumuhutto ca, suyiṭṭhaṃ brahmacārisu.‘‘Padakkhiṇaṃ kāyakammaṃ, vācākammaṃ padakkhiṇaṃ;Padakkhiṇaṃ manokammaṃ, paṇīdhi te padakkhiṇe;Padakkhiṇāni katvāna, labhantatthe padakkhiṇe.‘‘Te atthaladdhā sukhitā, viruḷhā buddhasāsane;Arogā sukhitā hotha, saha sabbehi ñātibhī’’ti.dasamaṃ;",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 155
+          }
+        ],
+        "type": "verse",
+        "reference": "0-1"
+      },
+      {
+        "lines": [
+          {
+            "start": 155,
+            "end": 316
+          }
+        ],
+        "type": "verse",
+        "reference": "0-2"
+      },
+      {
+        "lines": [
+          {
+            "start": 316,
+            "end": 473
+          }
+        ],
+        "type": "verse",
+        "reference": "0-3"
+      },
+      {
+        "lines": [
+          {
+            "start": 473,
+            "end": 524
+          }
+        ],
+        "type": "verse",
+        "reference": "0-4"
+      },
+      {
+        "lines": [
+          {
+            "start": 524,
+            "end": 569
+          }
+        ],
+        "type": "verse",
+        "reference": "0-5"
+      },
+      {
+        "lines": [
+          {
+            "start": 569,
+            "end": 618
+          }
+        ],
+        "type": "verse",
+        "reference": "0-6"
+      },
+      {
+        "lines": [
+          {
+            "start": 618,
+            "end": 664
+          }
+        ],
+        "type": "verse",
+        "reference": "0-7"
+      },
+      {
+        "lines": [
+          {
+            "start": 664,
+            "end": 710
+          }
+        ],
+        "type": "verse",
+        "reference": "0-8"
+      },
+      {
+        "lines": [
+          {
+            "start": 710,
+            "end": 757
+          }
+        ],
+        "type": "verse",
+        "reference": "0-9"
+      },
+      {
+        "lines": [
+          {
+            "start": 757,
+            "end": 803
+          }
+        ],
+        "type": "verse",
+        "reference": "0-10"
+      },
+      {
+        "lines": [
+          {
+            "start": 803,
+            "end": 811
+          }
+        ],
+        "type": "verse",
+        "reference": "0-11"
+      }
+    ]
+  }
+}

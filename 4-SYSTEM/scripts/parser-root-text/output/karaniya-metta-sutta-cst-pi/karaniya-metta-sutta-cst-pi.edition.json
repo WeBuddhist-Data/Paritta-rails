@@ -1,0 +1,221 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0501m.mul.xml"
+  },
+  "content": "Karaṇīyamatthakusalena, yantasantaṃ padaṃ abhisamecca;Sakko ujū ca suhujū ca, suvaco cassa mudu anatimānī.Santussako ca subharo ca, appakicco ca sallahukavutti;Santindriyo ca nipako ca, appagabbho kulesvananugiddho.Na ca khuddamācare kiñci, yena viññū pare upavadeyyuṃ;Sukhinova khemino hontu, sabbasattā bhavantu sukhitattā.Ye keci pāṇabhūtatthi, tasā vā thāvarā vanavasesā;Dīghā vā yeva mahantā, majjhimā rassakā aṇukathūlā.Diṭṭhā vā yeva adiṭṭhā, ye va dūre vasanti avidūre;Bhūtā va sambhavesī va, sabbasattā bhavantu sukhitattā.Na paro paraṃ nikubbetha, nātimaññetha katthaci na kañci;Byārosanā paṭighasaññā, nāññamaññassa dukkhamiccheyya.Mātā yathā niyaṃ puttamāyusā ekaputtamanurakkhe;Evampi sabbabhūtesu, mānasaṃ bhāvaye aparimāṇaṃ.Mettañca sabbalokasmi, mānasaṃ bhāvaye aparimāṇaṃ;Uddhaṃ adho ca tiriyañca, asambādhaṃ averamasapattaṃ.Tiṭṭhaṃ caraṃ nisinno va, sayāno yāvatāssa vitamiddho;Etaṃ satiṃ adhiṭṭheyya, brahmametaṃ vihāramidhamāhu.Diṭṭhiñca anupaggamma, sīlavā dassanena sampanno;Kāmesu vinaya gedhaṃ, na hi jātuggabbhaseyya puna retīti.Mettasuttaṃ niṭṭhitaṃ.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 54
+          }
+        ],
+        "type": "verse",
+        "reference": "0-1"
+      },
+      {
+        "lines": [
+          {
+            "start": 54,
+            "end": 106
+          }
+        ],
+        "type": "verse",
+        "reference": "0-2"
+      },
+      {
+        "lines": [
+          {
+            "start": 106,
+            "end": 160
+          }
+        ],
+        "type": "verse",
+        "reference": "0-3"
+      },
+      {
+        "lines": [
+          {
+            "start": 160,
+            "end": 215
+          }
+        ],
+        "type": "verse",
+        "reference": "0-4"
+      },
+      {
+        "lines": [
+          {
+            "start": 215,
+            "end": 269
+          }
+        ],
+        "type": "verse",
+        "reference": "0-5"
+      },
+      {
+        "lines": [
+          {
+            "start": 269,
+            "end": 325
+          }
+        ],
+        "type": "verse",
+        "reference": "0-6"
+      },
+      {
+        "lines": [
+          {
+            "start": 325,
+            "end": 375
+          }
+        ],
+        "type": "verse",
+        "reference": "0-7"
+      },
+      {
+        "lines": [
+          {
+            "start": 375,
+            "end": 426
+          }
+        ],
+        "type": "verse",
+        "reference": "0-8"
+      },
+      {
+        "lines": [
+          {
+            "start": 426,
+            "end": 477
+          }
+        ],
+        "type": "verse",
+        "reference": "0-9"
+      },
+      {
+        "lines": [
+          {
+            "start": 477,
+            "end": 532
+          }
+        ],
+        "type": "verse",
+        "reference": "0-10"
+      },
+      {
+        "lines": [
+          {
+            "start": 532,
+            "end": 589
+          }
+        ],
+        "type": "verse",
+        "reference": "0-11"
+      },
+      {
+        "lines": [
+          {
+            "start": 589,
+            "end": 643
+          }
+        ],
+        "type": "verse",
+        "reference": "0-12"
+      },
+      {
+        "lines": [
+          {
+            "start": 643,
+            "end": 691
+          }
+        ],
+        "type": "verse",
+        "reference": "0-13"
+      },
+      {
+        "lines": [
+          {
+            "start": 691,
+            "end": 739
+          }
+        ],
+        "type": "verse",
+        "reference": "0-14"
+      },
+      {
+        "lines": [
+          {
+            "start": 739,
+            "end": 789
+          }
+        ],
+        "type": "verse",
+        "reference": "0-15"
+      },
+      {
+        "lines": [
+          {
+            "start": 789,
+            "end": 842
+          }
+        ],
+        "type": "verse",
+        "reference": "0-16"
+      },
+      {
+        "lines": [
+          {
+            "start": 842,
+            "end": 896
+          }
+        ],
+        "type": "verse",
+        "reference": "0-17"
+      },
+      {
+        "lines": [
+          {
+            "start": 896,
+            "end": 948
+          }
+        ],
+        "type": "verse",
+        "reference": "0-18"
+      },
+      {
+        "lines": [
+          {
+            "start": 948,
+            "end": 997
+          }
+        ],
+        "type": "verse",
+        "reference": "0-19"
+      },
+      {
+        "lines": [
+          {
+            "start": 997,
+            "end": 1054
+          }
+        ],
+        "type": "verse",
+        "reference": "0-20"
+      },
+      {
+        "lines": [
+          {
+            "start": 1054,
+            "end": 1076
+          }
+        ],
+        "type": "verse",
+        "reference": "0-21"
+      }
+    ]
+  }
+}

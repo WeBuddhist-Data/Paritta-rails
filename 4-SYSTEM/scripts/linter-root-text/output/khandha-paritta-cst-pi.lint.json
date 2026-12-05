@@ -1,23 +1,18 @@
 {
   "status": "ok",
-  "source": "khandha-paritta-cst-pi.md",
-  "validated_at": "2026-12-03T18:01:29.564815+00:00",
+  "source": "1-SOURCES/Text/khandha-paritta-cst-pi.md",
+  "validated_at": "2026-12-03T19:14:13.010152+00:00",
   "notes": [
     "wiki: not set (optional)",
     "date: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "source: source_url = 'https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0402m3.mul.xml'",
-    "durchens: 5 from 5 durchen definition(s); footnotes: 1 from 1 footnote definition(s), placed by position",
+    "durchens: 0 from 0 durchen definition(s); footnotes: 6 from 6 footnote definition(s), placed by position",
     "toc: 1 headers found"
   ],
   "warnings": [
-    "contributions: author/translator missing — ignored for now",
-    "segment 3 (^67-2): footnote [^d1] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'dvipādakehi'",
-    "segment 4 (^67-3): footnote [^d2] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'dvipādako'",
-    "segment 5 (^67-4): footnote [^d3] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'kañci'",
-    "segment 6 (^67-5): footnote [^d4] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'sarīsapāni'",
-    "segment 7 (^67-6): footnote [^d5] has no ༼…༽ witness, so no lemma — the durchen will span the syllable before it, 'parittā'"
+    "contributions: author/translator missing — ignored for now"
   ],
   "text_input": {
     "bdrc": null,

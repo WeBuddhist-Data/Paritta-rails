@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://webuddhist.com/"
+  },
+  "content": "**Buddha Vandanā**Iti pi so Bhagavā Arahaṃ Sammāsambuddho.Vijjācaraṇasampanno Sugato Lokavidū.Anuttaro Purisadammasārathī.Satthā Devamanussānaṃ Buddho Bhagavāti.**Dhamma Vandanā**Svākkhāto Bhagavatā Dhammo.Sandiṭṭhiko Akāliko.Ehipassiko Opanayiko.Paccattaṃ Veditabbo Viññūhīti.**Saṅgha Vandanā**Supaṭipanno Bhagavato Sāvakasaṅgho.Ujupaṭipanno Bhagavato Sāvakasaṅgho.Ñāyapaṭipanno Bhagavato Sāvakasaṅgho.Sāmīcipaṭipanno Bhagavato Sāvakasaṅgho.Yadidaṃ Cattāri Purisayugāni, Aṭṭha Purisapuggalā.Esa Bhagavato Sāvakasaṅgho.Āhuneyyo Pāhuneyyo Dakkhiṇeyyo Añjalikaraṇīyo.Anuttaraṃ Puññakkhettaṃ Lokassāti.Sādhu! Sādhu! Sādhu!",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 18
+          }
+        ],
+        "type": "verse",
+        "reference": "0-1"
+      },
+      {
+        "lines": [
+          {
+            "start": 18,
+            "end": 58
+          }
+        ],
+        "type": "verse",
+        "reference": "0-2"
+      },
+      {
+        "lines": [
+          {
+            "start": 58,
+            "end": 94
+          }
+        ],
+        "type": "verse",
+        "reference": "0-3"
+      },
+      {
+        "lines": [
+          {
+            "start": 94,
+            "end": 122
+          }
+        ],
+        "type": "verse",
+        "reference": "0-4"
+      },
+      {
+        "lines": [
+          {
+            "start": 122,
+            "end": 161
+          }
+        ],
+        "type": "verse",
+        "reference": "0-5"
+      },
+      {
+        "lines": [
+          {
+            "start": 161,
+            "end": 179
+          }
+        ],
+        "type": "verse",
+        "reference": "0-6"
+      },
+      {
+        "lines": [
+          {
+            "start": 179,
+            "end": 206
+          }
+        ],
+        "type": "verse",
+        "reference": "0-7"
+      },
+      {
+        "lines": [
+          {
+            "start": 206,
+            "end": 226
+          }
+        ],
+        "type": "verse",
+        "reference": "0-8"
+      },
+      {
+        "lines": [
+          {
+            "start": 226,
+            "end": 247
+          }
+        ],
+        "type": "verse",
+        "reference": "0-9"
+      },
+      {
+        "lines": [
+          {
+            "start": 247,
+            "end": 277
+          }
+        ],
+        "type": "verse",
+        "reference": "0-10"
+      },
+      {
+        "lines": [
+          {
+            "start": 277,
+            "end": 295
+          }
+        ],
+        "type": "verse",
+        "reference": "0-11"
+      },
+      {
+        "lines": [
+          {
+            "start": 295,
+            "end": 330
+          }
+        ],
+        "type": "verse",
+        "reference": "0-12"
+      },
+      {
+        "lines": [
+          {
+            "start": 330,
+            "end": 366
+          }
+        ],
+        "type": "verse",
+        "reference": "0-13"
+      },
+      {
+        "lines": [
+          {
+            "start": 366,
+            "end": 403
+          }
+        ],
+        "type": "verse",
+        "reference": "0-14"
+      },
+      {
+        "lines": [
+          {
+            "start": 403,
+            "end": 442
+          }
+        ],
+        "type": "verse",
+        "reference": "0-15"
+      },
+      {
+        "lines": [
+          {
+            "start": 442,
+            "end": 492
+          }
+        ],
+        "type": "verse",
+        "reference": "0-16"
+      },
+      {
+        "lines": [
+          {
+            "start": 492,
+            "end": 519
+          }
+        ],
+        "type": "verse",
+        "reference": "0-17"
+      },
+      {
+        "lines": [
+          {
+            "start": 519,
+            "end": 565
+          }
+        ],
+        "type": "verse",
+        "reference": "0-18"
+      },
+      {
+        "lines": [
+          {
+            "start": 565,
+            "end": 599
+          }
+        ],
+        "type": "verse",
+        "reference": "0-19"
+      },
+      {
+        "lines": [
+          {
+            "start": 599,
+            "end": 619
+          }
+        ],
+        "type": "verse",
+        "reference": "0-20"
+      }
+    ]
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0501m.mul.xml"
+  },
+  "content": "Yānīdha bhūtāni samāgatāni,bhummāni vā yāni va antalikkhe;Sabbeva bhūtā sumanā bhavantu,athopi sakkacca suṇantu bhāsitaṃ.Tasmā hi bhūtā nisāmetha sabbe,mettaṃ karotha mānusiyā pajāya;Divā ca ratto ca haranti ye baliṃ,tasmā hi ne rakkhatha appamattā.Yaṃ kiñci vittaṃ idha vā huraṃ vā,saggesu vā yaṃ ratanaṃ paṇītaṃ;Na no samaṃ atthi tathāgatena,idampi buddhe ratanaṃ paṇītaṃ;Etena saccena suvatthi hotu.Khayaṃ virāgaṃ amataṃ paṇītaṃ,yadajjhagā sakyamunī samāhito;Na tena dhammena samatthi kiñci,idampi dhamme ratanaṃ paṇītaṃ;Etena saccena suvatthi hotu.Yaṃ buddhaseṭṭho parivaṇṇayī suciṃ,samādhimānantarikaññamāhu;Samādhinā tena samo na vijjati,idampi dhamme ratanaṃ paṇītaṃ;Etena saccena suvatthi hotu.Ye puggalā aṭṭha sataṃ pasatthā,cattāri etāni yugāni honti;Te dakkhiṇeyyā sugatassa sāvakā,etesu dinnāni mahapphalāni;Idampi saṅghe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Ye suppayuttā manasā daḷhena,nikkāmino gotamasāsanamhi;Te pattipattā amataṃ vigayha,laddhā mudhā nibbutiṃ bhuñjamānā;Idampi saṅghe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Yathindakhīlo pathavissito siyā,catubbhi vātehi asampakampiyo;Tathūpamaṃ sappurisaṃ vadāmi,yo ariyasaccāni avecca passati;Idampi saṅghe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Ye ariyasaccāni vibhāvayanti,gambhīrapaññena sudesitāni;Kiñcāpi te honti bhusaṃ pamattā,na te bhavaṃ aṭṭhamamādiyanti;Idampi saṅghe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Sahāvassa dassanasampadāya,tayassu dhammā jahitā bhavanti;Sakkāyadiṭṭhī vicikicchitañca,sīlabbataṃ vāpi yadatthi kiñci.Catūhapāyehi ca vippamutto,chaccābhiṭhānāni abhabba kātuṃ;Idampi saṅghe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Kiñcāpi so kamma karoti pāpakaṃ,kāyena vācā uda cetasā vā;Abhabba so tassa paṭicchadāya,abhabbatā diṭṭhapadassa vuttā;Idampi saṅghe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Vanappagumbe yatha phussitagge,gimhānamāse paṭhamasmiṃ gimhe;Tathūpamaṃ dhammavaraṃ adesayi,nibbānagāmiṃ paramaṃ hitāya;Idampi buddhe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Varo varaññū varado varāharo,anuttaro dhammavaraṃ adesayi;Idampi buddhe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Khīṇaṃ purāṇaṃ nava natthi sambhavaṃ,virattacittāyatike bhavasmiṃ;Te khīṇabījā avirūḷhichandā,nibbanti dhīrā yathāyaṃ padīpo;Idampi saṅghe ratanaṃ paṇītaṃ,etena saccena suvatthi hotu.Yānīdha bhūtāni samāgatāni,bhummāni vā yāni va antalikkhe;Tathāgataṃ devamanussapūjitaṃ,buddhaṃ namassāma suvatthi hotu.Yānīdha bhūtāni samāgatāni,bhummāni vā yāni va antalikkhe;Tathāgataṃ devamanussapūjitaṃ,dhammaṃ namassāma suvatthi hotu.Yānīdha bhūtāni samāgatāni,bhummāni vā yāni va antalikkhe;Tathāgataṃ devamanussapūjitaṃ,saṅghaṃ namassāma suvatthi hotūti.Ratanasuttaṃ niṭṭhitaṃ.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 27
+          }
+        ],
+        "type": "verse",
+        "reference": "0-1"
+      },
+      {
+        "lines": [
+          {
+            "start": 27,
+            "end": 58
+          }
+        ],
+        "type": "verse",
+        "reference": "0-2"
+      },
+      {
+        "lines": [
+          {
+            "start": 58,
+            "end": 88
+          }
+        ],
+        "type": "verse",
+        "reference": "0-3"
+      },
+      {
+        "lines": [
+          {
+            "start": 88,
+            "end": 121
+          }
+        ],
+        "type": "verse",
+        "reference": "0-4"
+      },
+      {
+        "lines": [
+          {
+            "start": 121,
+            "end": 152
+          }
+        ],
+        "type": "verse",
+        "reference": "0-5"
+      },
+      {
+        "lines": [
+          {
+            "start": 152,
+            "end": 183
+          }
+        ],
+        "type": "verse",
+        "reference": "0-6"
+      },
+      {
+        "lines": [
+          {
+            "start": 183,
+            "end": 217
+          }
+        ],
+        "type": "verse",
+        "reference": "0-7"
+      },
+      {
+        "lines": [
+          {
+            "start": 217,
+            "end": 249
+          }
+        ],
+        "type": "verse",
+        "reference": "0-8"
+      },
+      {
+        "lines": [
+          {
+            "start": 249,
+            "end": 283
+          }
+        ],
+        "type": "verse",
+        "reference": "0-9"
+      },
+      {
+        "lines": [
+          {
+            "start": 283,
+            "end": 314
+          }
+        ],
+        "type": "verse",
+        "reference": "0-10"
+      },
+      {
+        "lines": [
+          {
+            "start": 314,
+            "end": 344
+          }
+        ],
+        "type": "verse",
+        "reference": "0-11"
+      },
+      {
+        "lines": [
+          {
+            "start": 344,
+            "end": 374
+          }
+        ],
+        "type": "verse",
+        "reference": "0-12"
+      },
+      {
+        "lines": [
+          {
+            "start": 374,
+            "end": 402
+          }
+        ],
+        "type": "verse",
+        "reference": "0-13"
+      },
+      {
+        "lines": [
+          {
+            "start": 402,
+            "end": 432
+          }
+        ],
+        "type": "verse",
+        "reference": "0-14"
+      },
+      {
+        "lines": [
+          {
+            "start": 432,
+            "end": 462
+          }
+        ],
+        "type": "verse",
+        "reference": "0-15"
+      },
+      {
+        "lines": [
+          {
+            "start": 462,
+            "end": 494
+          }
+        ],
+        "type": "verse",
+        "reference": "0-16"
+      },
+      {
+        "lines": [
+          {
+            "start": 494,
+            "end": 524
+          }
+        ],
+        "type": "verse",
+        "reference": "0-17"
+      },
+      {
+        "lines": [
+          {
+            "start": 524,
+            "end": 552
+          }
+        ],
+        "type": "verse",
+        "reference": "0-18"
+      },
+      {
+        "lines": [
+          {
+            "start": 552,
+            "end": 587
+          }
+        ],
+        "type": "verse",
+        "reference": "0-19"
+      },
+      {
+        "lines": [
+          {
+            "start": 587,
+            "end": 613
+          }
+        ],
+        "type": "verse",
+        "reference": "0-20"
+      },
+      {
+        "lines": [
+          {
+            "start": 613,
+            "end": 644
+          }
+        ],
+        "type": "verse",
+        "reference": "0-21"
+      },
+      {
+        "lines": [
+          {
+            "start": 644,
+            "end": 674
+          }
+        ],
+        "type": "verse",
+        "reference": "0-22"
+      },
+      {
+        "lines": [
+          {
+            "start": 674,
+            "end": 702
+          }
+        ],
+        "type": "verse",
+        "reference": "0-23"
+      },
+      {
+        "lines": [
+          {
+            "start": 702,
+            "end": 734
+          }
+        ],
+        "type": "verse",
+        "reference": "0-24"
+      },
+      {
+        "lines": [
+          {
+            "start": 734,
+            "end": 761
+          }
+        ],
+        "type": "verse",
+        "reference": "0-25"
+      },
+      {
+        "lines": [
+          {
+            "start": 761,
+            "end": 793
+          }
+        ],
+        "type": "verse",
+        "reference": "0-26"
+      },
+      {
+        "lines": [
+          {
+            "start": 793,
+            "end": 820
+          }
+        ],
+        "type": "verse",
+        "reference": "0-27"
+      },
+      {
+        "lines": [
+          {
+            "start": 820,
+            "end": 850
+          }
+        ],
+        "type": "verse",
+        "reference": "0-28"
+      },
+      {
+        "lines": [
+          {
+            "start": 850,
+            "end": 878
+          }
+        ],
+        "type": "verse",
+        "reference": "0-29"
+      },
+      {
+        "lines": [
+          {
+            "start": 878,
+            "end": 907
+          }
+        ],
+        "type": "verse",
+        "reference": "0-30"
+      },
+      {
+        "lines": [
+          {
+            "start": 907,
+            "end": 933
+          }
+        ],
+        "type": "verse",
+        "reference": "0-31"
+      },
+      {
+        "lines": [
+          {
+            "start": 933,
+            "end": 962
+          }
+        ],
+        "type": "verse",
+        "reference": "0-32"
+      },
+      {
+        "lines": [
+          {
+            "start": 962,
+            "end": 995
+          }
+        ],
+        "type": "verse",
+        "reference": "0-33"
+      },
+      {
+        "lines": [
+          {
+            "start": 995,
+            "end": 1025
+          }
+        ],
+        "type": "verse",
+        "reference": "0-34"
+      },
+      {
+        "lines": [
+          {
+            "start": 1025,
+            "end": 1053
+          }
+        ],
+        "type": "verse",
+        "reference": "0-35"
+      },
+      {
+        "lines": [
+          {
+            "start": 1053,
+            "end": 1085
+          }
+        ],
+        "type": "verse",
+        "reference": "0-36"
+      },
+      {
+        "lines": [
+          {
+            "start": 1085,
+            "end": 1115
+          }
+        ],
+        "type": "verse",
+        "reference": "0-37"
+      },
+      {
+        "lines": [
+          {
+            "start": 1115,
+            "end": 1144
+          }
+        ],
+        "type": "verse",
+        "reference": "0-38"
+      },
+      {
+        "lines": [
+          {
+            "start": 1144,
+            "end": 1175
+          }
+        ],
+        "type": "verse",
+        "reference": "0-39"
+      },
+      {
+        "lines": [
+          {
+            "start": 1175,
+            "end": 1205
+          }
+        ],
+        "type": "verse",
+        "reference": "0-40"
+      },
+      {
+        "lines": [
+          {
+            "start": 1205,
+            "end": 1233
+          }
+        ],
+        "type": "verse",
+        "reference": "0-41"
+      },
+      {
+        "lines": [
+          {
+            "start": 1233,
+            "end": 1262
+          }
+        ],
+        "type": "verse",
+        "reference": "0-42"
+      },
+      {
+        "lines": [
+          {
+            "start": 1262,
+            "end": 1289
+          }
+        ],
+        "type": "verse",
+        "reference": "0-43"
+      },
+      {
+        "lines": [
+          {
+            "start": 1289,
+            "end": 1321
+          }
+        ],
+        "type": "verse",
+        "reference": "0-44"
+      },
+      {
+        "lines": [
+          {
+            "start": 1321,
+            "end": 1351
+          }
+        ],
+        "type": "verse",
+        "reference": "0-45"
+      },
+      {
+        "lines": [
+          {
+            "start": 1351,
+            "end": 1381
+          }
+        ],
+        "type": "verse",
+        "reference": "0-46"
+      },
+      {
+        "lines": [
+          {
+            "start": 1381,
+            "end": 1409
+          }
+        ],
+        "type": "verse",
+        "reference": "0-47"
+      },
+      {
+        "lines": [
+          {
+            "start": 1409,
+            "end": 1436
+          }
+        ],
+        "type": "verse",
+        "reference": "0-48"
+      },
+      {
+        "lines": [
+          {
+            "start": 1436,
+            "end": 1467
+          }
+        ],
+        "type": "verse",
+        "reference": "0-49"
+      },
+      {
+        "lines": [
+          {
+            "start": 1467,
+            "end": 1497
+          }
+        ],
+        "type": "verse",
+        "reference": "0-50"
+      },
+      {
+        "lines": [
+          {
+            "start": 1497,
+            "end": 1528
+          }
+        ],
+        "type": "verse",
+        "reference": "0-51"
+      },
+      {
+        "lines": [
+          {
+            "start": 1528,
+            "end": 1555
+          }
+        ],
+        "type": "verse",
+        "reference": "0-52"
+      },
+      {
+        "lines": [
+          {
+            "start": 1555,
+            "end": 1586
+          }
+        ],
+        "type": "verse",
+        "reference": "0-53"
+      },
+      {
+        "lines": [
+          {
+            "start": 1586,
+            "end": 1616
+          }
+        ],
+        "type": "verse",
+        "reference": "0-54"
+      },
+      {
+        "lines": [
+          {
+            "start": 1616,
+            "end": 1644
+          }
+        ],
+        "type": "verse",
+        "reference": "0-55"
+      },
+      {
+        "lines": [
+          {
+            "start": 1644,
+            "end": 1676
+          }
+        ],
+        "type": "verse",
+        "reference": "0-56"
+      },
+      {
+        "lines": [
+          {
+            "start": 1676,
+            "end": 1702
+          }
+        ],
+        "type": "verse",
+        "reference": "0-57"
+      },
+      {
+        "lines": [
+          {
+            "start": 1702,
+            "end": 1732
+          }
+        ],
+        "type": "verse",
+        "reference": "0-58"
+      },
+      {
+        "lines": [
+          {
+            "start": 1732,
+            "end": 1762
+          }
+        ],
+        "type": "verse",
+        "reference": "0-59"
+      },
+      {
+        "lines": [
+          {
+            "start": 1762,
+            "end": 1792
+          }
+        ],
+        "type": "verse",
+        "reference": "0-60"
+      },
+      {
+        "lines": [
+          {
+            "start": 1792,
+            "end": 1820
+          }
+        ],
+        "type": "verse",
+        "reference": "0-61"
+      },
+      {
+        "lines": [
+          {
+            "start": 1820,
+            "end": 1851
+          }
+        ],
+        "type": "verse",
+        "reference": "0-62"
+      },
+      {
+        "lines": [
+          {
+            "start": 1851,
+            "end": 1881
+          }
+        ],
+        "type": "verse",
+        "reference": "0-63"
+      },
+      {
+        "lines": [
+          {
+            "start": 1881,
+            "end": 1912
+          }
+        ],
+        "type": "verse",
+        "reference": "0-64"
+      },
+      {
+        "lines": [
+          {
+            "start": 1912,
+            "end": 1940
+          }
+        ],
+        "type": "verse",
+        "reference": "0-65"
+      },
+      {
+        "lines": [
+          {
+            "start": 1940,
+            "end": 1970
+          }
+        ],
+        "type": "verse",
+        "reference": "0-66"
+      },
+      {
+        "lines": [
+          {
+            "start": 1970,
+            "end": 1998
+          }
+        ],
+        "type": "verse",
+        "reference": "0-67"
+      },
+      {
+        "lines": [
+          {
+            "start": 1998,
+            "end": 2027
+          }
+        ],
+        "type": "verse",
+        "reference": "0-68"
+      },
+      {
+        "lines": [
+          {
+            "start": 2027,
+            "end": 2056
+          }
+        ],
+        "type": "verse",
+        "reference": "0-69"
+      },
+      {
+        "lines": [
+          {
+            "start": 2056,
+            "end": 2086
+          }
+        ],
+        "type": "verse",
+        "reference": "0-70"
+      },
+      {
+        "lines": [
+          {
+            "start": 2086,
+            "end": 2114
+          }
+        ],
+        "type": "verse",
+        "reference": "0-71"
+      },
+      {
+        "lines": [
+          {
+            "start": 2114,
+            "end": 2151
+          }
+        ],
+        "type": "verse",
+        "reference": "0-72"
+      },
+      {
+        "lines": [
+          {
+            "start": 2151,
+            "end": 2180
+          }
+        ],
+        "type": "verse",
+        "reference": "0-73"
+      },
+      {
+        "lines": [
+          {
+            "start": 2180,
+            "end": 2208
+          }
+        ],
+        "type": "verse",
+        "reference": "0-74"
+      },
+      {
+        "lines": [
+          {
+            "start": 2208,
+            "end": 2239
+          }
+        ],
+        "type": "verse",
+        "reference": "0-75"
+      },
+      {
+        "lines": [
+          {
+            "start": 2239,
+            "end": 2269
+          }
+        ],
+        "type": "verse",
+        "reference": "0-76"
+      },
+      {
+        "lines": [
+          {
+            "start": 2269,
+            "end": 2297
+          }
+        ],
+        "type": "verse",
+        "reference": "0-77"
+      },
+      {
+        "lines": [
+          {
+            "start": 2297,
+            "end": 2324
+          }
+        ],
+        "type": "verse",
+        "reference": "0-78"
+      },
+      {
+        "lines": [
+          {
+            "start": 2324,
+            "end": 2355
+          }
+        ],
+        "type": "verse",
+        "reference": "0-79"
+      },
+      {
+        "lines": [
+          {
+            "start": 2355,
+            "end": 2385
+          }
+        ],
+        "type": "verse",
+        "reference": "0-80"
+      },
+      {
+        "lines": [
+          {
+            "start": 2385,
+            "end": 2417
+          }
+        ],
+        "type": "verse",
+        "reference": "0-81"
+      },
+      {
+        "lines": [
+          {
+            "start": 2417,
+            "end": 2444
+          }
+        ],
+        "type": "verse",
+        "reference": "0-82"
+      },
+      {
+        "lines": [
+          {
+            "start": 2444,
+            "end": 2475
+          }
+        ],
+        "type": "verse",
+        "reference": "0-83"
+      },
+      {
+        "lines": [
+          {
+            "start": 2475,
+            "end": 2505
+          }
+        ],
+        "type": "verse",
+        "reference": "0-84"
+      },
+      {
+        "lines": [
+          {
+            "start": 2505,
+            "end": 2537
+          }
+        ],
+        "type": "verse",
+        "reference": "0-85"
+      },
+      {
+        "lines": [
+          {
+            "start": 2537,
+            "end": 2564
+          }
+        ],
+        "type": "verse",
+        "reference": "0-86"
+      },
+      {
+        "lines": [
+          {
+            "start": 2564,
+            "end": 2595
+          }
+        ],
+        "type": "verse",
+        "reference": "0-87"
+      },
+      {
+        "lines": [
+          {
+            "start": 2595,
+            "end": 2625
+          }
+        ],
+        "type": "verse",
+        "reference": "0-88"
+      },
+      {
+        "lines": [
+          {
+            "start": 2625,
+            "end": 2659
+          }
+        ],
+        "type": "verse",
+        "reference": "0-89"
+      },
+      {
+        "lines": [
+          {
+            "start": 2659,
+            "end": 2682
+          }
+        ],
+        "type": "verse",
+        "reference": "0-90"
+      }
+    ]
+  }
+}

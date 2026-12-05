@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://github.com/VipassanaTech/tipitaka-xml/blob/09a5aa4b88d32ce39d3d0f639d0bb7398227e699/romn/s0402m3.mul.xml"
+  },
+  "content": "‘‘Virūpakkhehi me mettaṃ, mettaṃ erāpathehi me;Chabyāputtehi me mettaṃ, mettaṃ kaṇhāgotamakehi ca.‘‘Apādakehi me mettaṃ, mettaṃ dvipādakehi me;Catuppadehi me mettaṃ, mettaṃ bahuppadehi me.‘‘Mā maṃ apādako hiṃsi, mā maṃ hiṃsi dvipādako;Mā maṃ catuppado hiṃsi, mā maṃ hiṃsi bahuppado.‘‘Sabbe sattā sabbe pāṇā, sabbe bhūtā ca kevalā;Sabbe bhadrāni passantu, mā kañci pāpamāgamā.‘‘Appamāṇo buddho, appamāṇo dhammo;Appamāṇo saṅgho,pamāṇavantāni sarīsapāni.‘‘Ahivicchikā satapadī, uṇṇanābhī sarabūmūsikā;Katā me rakkhā katā me parittā,paṭikkamantu bhūtāni;Sohaṃ namo bhagavato,namo sattannaṃ sammāsambuddhāna’’nti.sattamaṃ;",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 47
+          }
+        ],
+        "type": "verse",
+        "reference": "0-1"
+      },
+      {
+        "lines": [
+          {
+            "start": 47,
+            "end": 98
+          }
+        ],
+        "type": "verse",
+        "reference": "0-2"
+      },
+      {
+        "lines": [
+          {
+            "start": 98,
+            "end": 143
+          }
+        ],
+        "type": "verse",
+        "reference": "0-3"
+      },
+      {
+        "lines": [
+          {
+            "start": 143,
+            "end": 188
+          }
+        ],
+        "type": "verse",
+        "reference": "0-4"
+      },
+      {
+        "lines": [
+          {
+            "start": 188,
+            "end": 235
+          }
+        ],
+        "type": "verse",
+        "reference": "0-5"
+      },
+      {
+        "lines": [
+          {
+            "start": 235,
+            "end": 282
+          }
+        ],
+        "type": "verse",
+        "reference": "0-6"
+      },
+      {
+        "lines": [
+          {
+            "start": 282,
+            "end": 330
+          }
+        ],
+        "type": "verse",
+        "reference": "0-7"
+      },
+      {
+        "lines": [
+          {
+            "start": 330,
+            "end": 375
+          }
+        ],
+        "type": "verse",
+        "reference": "0-8"
+      },
+      {
+        "lines": [
+          {
+            "start": 375,
+            "end": 410
+          },
+          {
+            "start": 410,
+            "end": 426
+          }
+        ],
+        "type": "verse",
+        "reference": "0-9"
+      },
+      {
+        "lines": [
+          {
+            "start": 426,
+            "end": 451
+          },
+          {
+            "start": 451,
+            "end": 491
+          }
+        ],
+        "type": "verse",
+        "reference": "0-10"
+      },
+      {
+        "lines": [
+          {
+            "start": 491,
+            "end": 498
+          },
+          {
+            "start": 498,
+            "end": 529
+          }
+        ],
+        "type": "verse",
+        "reference": "0-11"
+      },
+      {
+        "lines": [
+          {
+            "start": 529,
+            "end": 550
+          },
+          {
+            "start": 550,
+            "end": 571
+          }
+        ],
+        "type": "verse",
+        "reference": "0-12"
+      },
+      {
+        "lines": [
+          {
+            "start": 571,
+            "end": 608
+          }
+        ],
+        "type": "verse",
+        "reference": "0-13"
+      },
+      {
+        "lines": [
+          {
+            "start": 608,
+            "end": 617
+          }
+        ],
+        "type": "verse",
+        "reference": "0-14"
+      }
+    ]
+  }
+}
